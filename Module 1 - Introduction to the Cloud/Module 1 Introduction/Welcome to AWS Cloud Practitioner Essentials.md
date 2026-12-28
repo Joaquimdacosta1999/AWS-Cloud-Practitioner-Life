@@ -20,6 +20,8 @@
 - On-premises data centers require over-provisioning for peak demand, leaving idle capacity during quiet hours.
 - On AWS, you provision resources when demand rises and deprovision them when demand drops — you stop paying immediately.
 
+[![Watch: Welcome to AWS Cloud Practitioner Essentials (7:46)](../images/welcome-video-thumbnail.png)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
+
 ### 3. Workload-Specific Compute
 - Just as a coffee shop uses different machines for different drinks, AWS provides different compute instance types tailored to specific workloads.
 
