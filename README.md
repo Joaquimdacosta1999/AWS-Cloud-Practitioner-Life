@@ -1,50 +1,98 @@
-# AWS Cloud Practitioner Life
+# ☁️ AWS Cloud Practitioner Life
 
-<!-- Exam & Study Badges -->
-![Exam](https://img.shields.io/badge/EXAM-CLF--C02-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![Study Start](https://img.shields.io/badge/STUDY%20START-DEC%202026-FF9900?style=for-the-badge)
-![Target](https://img.shields.io/badge/TARGET-MAR%202027-0284C7?style=for-the-badge)
-![Progress](https://img.shields.io/badge/MODULES-1%2F11%20IN%20PROGRESS-10B981?style=for-the-badge)
-![License](https://img.shields.io/badge/LICENSE-MIT-65A30D?style=for-the-badge)
+![Exam](https://shields.io)
+![Study Start](https://shields.io)
+![Target](https://shields.io)
+![Progress](https://shields.io)
+![License](https://shields.io)
 
-<!-- AWS & Social Links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM_HANDLE)
-[![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
-[![AWS Skill Builder](https://img.shields.io/badge/AWS%20Skill%20Builder-CLF--C02%20Course-FF9900?style=for-the-badge&logo=amazonaws&logoColor=232F3E)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![X](https://shields.io)](https://x.com)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![GitHub](https://shields.io)](https://github.com/Joaquimdacosta1999)
+[![AWS Skill Builder](https://shields.io)](https://skillbuilder.aws)
 
-## Quick Links
-- [Study Progress Log](PROGRESS.md)
-- [Exam Domains & Study Docs](docs/README.md)
-- [4 Hands-On AWS Projects](projects/README.md)
-- [Contributing & Workflow](CONTRIBUTING.md)
-- [MIT License](LICENSE)
+---
 
-My personal study journal, notes, real-life examples, and hands-on labs for the **AWS Certified Cloud Practitioner (CLF-C02)** exam.
+## 👋 Welcome to My Cloud Engineering Logbook
 
-- **Author:** Joaquim Costa
-- **Course:** [AWS Cloud Practitioner Essentials (AWS Skill Builder)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
-- **Target Exam:** March 2027
+Howzit! I'm **Joaquim Costa**, building my cloud engineering foundation from the ground up toward the **AWS Certified Cloud Practitioner (CLF-C02)** credential by **March 2027**.
 
-## Course Modules
+Rather than treating certification prep as passive video watching, this repository serves as my **living architecture portfolio**. For every module, I break down abstract AWS concepts into real-world business scenarios—from handling Black Friday e-commerce spikes to securing mobile banking APIs—backed by visual Mermaid diagrams, exam trap alerts, and hands-on AWS labs.
 
-| # | Module | Status |
-|---|--------|--------|
-| 1 | [Module 1 - Introduction to the Cloud](<Module 1 - Introduction to the Cloud/README.md>) | In Progress |
-| 2 | Module 2 - Compute in the Cloud | Not Started |
-| 3 | Module 3 - Exploring Compute Services | Not Started |
-| 4 | Module 4 - Going Global | Not Started |
-| 5 | Module 5 - Networking | Not Started |
-| 6 | Module 6 - Storage | Not Started |
-| 7 | Module 7 - Databases | Not Started |
-| 8 | Module 8 - AI, ML, and Data Analytics | Not Started |
-| 9 | Module 9 - Security | Not Started |
-| 10 | Module 10 - Monitoring, Compliance, and Governance | Not Started |
-| 11 | Module 11 - Pricing and Support | Not Started |
+### 🧭 Quick Navigation
+* 📊 [Study Progress Log](./PROGRESS.md) — Daily study streak, completion metrics & milestone tracking
+* 📚 [Exam Domains & Study Docs](./docs) — CLF-C02 domain weights & exam readiness notes
+* 🛠️ [4 Hands-On AWS Projects](./projects) — Practical cloud builds & zero-spend billing setup
+* 🤝 [Contributing & Workflow](./CONTRIBUTING.md) — How this repository is structured & maintained
 
-## How This Repo Is Organized
-- Each **Module** has its own folder with a `README.md` summary page.
-- Each **Topic** inside a module has its own folder with a `README.md` summary/article page and individual lesson `.md` files.
-- Screenshots and diagrams live in an `images/` folder inside each module.
+---
 
+## 🏗️ End-to-End Certification Architecture
+
+```mermaid
+flowchart LR
+    subgraph P1["Phase 1: Foundations (Active 🟢)"]
+        M1["Mod 1–3:<br/>Cloud Intro & Compute"]
+    end
+    subgraph P2["Phase 2: Global & Network"]
+        M2["Mod 4–7:<br/>Regions, VPC, Storage & DBs"]
+    end
+    subgraph P3["Phase 3: Security & Cost"]
+        M3["Mod 8–11:<br/>AI, IAM, Governance & Billing"]
+    end
+    subgraph P4["Verification 🏆"]
+        Labs["4 Hands-On<br/>AWS Labs"] --> Cert(("CLF-C02<br/>Certified"))
+    end
+
+    P1 --> P2 --> P3 --> P4
+
+    style P1 fill:#1b3326,stroke:#10B981,stroke-width:2px,color:#fff
+    style Cert fill:#FF9900,stroke:#232F3E,stroke-width:2px,color:#000
+```
+
+---
+
+## 📚 11-Module Curriculum Roadmap
+
+1. **[Module 1 — Cloud Introduction](./Module%201%20-%20Introduction%20to%20the%20Cloud)** *(In Progress — 13%)*: Client-server architecture, elastic scaling vs. on-premises waste, and workload-specific compute.
+2. **Module 2 — Cloud Compute** *(Up Next)*: Virtual servers, instance lifecycle, and core compute mechanics.
+3. **Module 3 — Compute Services** *(Planned)*: Containers, serverless execution, and managed compute options.
+4. **Module 4 — Global Infrastructure** *(Planned)*: Regions, Availability Zones, and edge delivery.
+5. **Module 5 — Networking** *(Planned)*: Virtual private clouds, routing, and secure connectivity.
+6. **Module 6 — Storage** *(Planned)*: Object, block, and file storage tiers.
+7. **Module 7 — Databases** *(Planned)*: Relational vs. NoSQL managed database engines.
+8. **Module 8 — AI & Analytics** *(Planned)*: Data pipelines, machine learning, and generative AI services.
+9. **Module 9 — Security** *(Planned)*: Shared responsibility model, IAM access control, and threat defense.
+10. **Module 10 — Governance** *(Planned)*: Auditing, monitoring, and compliance frameworks.
+11. **Module 11 — Pricing & Support** *(Planned)*: Cost calculators, billing alerts, and AWS support tiers.
+
+---
+
+## 💡 How I Translate Theory into Architecture
+
+Every module follows a consistent, recruiter-readable engineering format:
+* **Visual System Flows:** Every architectural pattern is mapped using **Mermaid sequence diagrams, mindmaps, and decision trees** so complex cloud workflows can be understood in seconds.
+* **Real-World Analogies:** Abstract AWS terms are translated into tangible production scenarios—such as scaling virtual servers dynamically during flash sales instead of over-provisioning idle physical hardware.
+* **Active Recall Labs:** Each lesson concludes with collapsible self-test scenarios and **"Exam Trap Alerts"** highlighting common CLF-C02 pitfalls.
+
+---
+
+## 📂 Repository Architecture
+
+```text
+AWS-Cloud-Practitioner-Life/
+├── Module 1 - Introduction to the Cloud/   # Active module notes, diagrams & quizzes
+│   ├── Module 1 Introduction/              # Lesson deep-dives & Mermaid workflows
+│   ├── images/                             # Custom architecture graphics & screenshots
+│   └── README.md                           # Module-level progress & takeaways
+├── docs/                                   # CLF-C02 exam domain guides
+├── projects/                               # 4 hands-on AWS lab implementations
+├── PROGRESS.md                             # Chronological study log & milestone tracker
+└── README.md                               # Portfolio landing page
+```
+
+---
+
+## 📄 License
+Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more details.
