@@ -1,33 +1,41 @@
-# Module 1 Introduction
-
 # 🚀 Joaquim's AWS Cloud Practitioner Journey (CLF-C02)
 
 ![Status](https://shields.io)
-![Current Topic](https://shields.io)
+![Course Progress](https://shields.io)
 ![Target](https://shields.io)
 
-Welcome! I'm **Joaquim**, and this repository is my personal engineering logbook as I study for the **AWS Certified Cloud Practitioner** exam. Rather than just watching videos passively, I break down every lesson into real-world architecture scenarios, personal mental models, exam traps, and self-test quizzes.
+Howzit! I'm **Joaquim**, and this repository is my personal cloud engineering logbook as I prepare for the **AWS Certified Cloud Practitioner (CLF-C02)** exam. Instead of passively watching videos, I translate every AWS Skill Builder module into real-world architecture diagrams, personal mental models, exam traps, and self-test quizzes.
 
 ---
 
-## 📍 Current Topic Focus: Cloud Introduction
-**Started:** December 28, 2026  
+## 🗺️ My Certification Architecture Map
+```mermaid
+flowchart LR
+    A[Module 1: Cloud Intro] -->|Completed ✅| B[Module 2: Compute & EC2]
+    B --> C[Module 3: Global Infrastructure]
+    C --> D[Module 4: Networking & Security]
+    D --> E((🏆 CLF-C02 Exam Ready))
 
-Right now, I am diving into the foundational mechanics of cloud computing—specifically how AWS replaces rigid, expensive physical data centers with flexible, on-demand infrastructure.
+    style A fill:#232f3e,stroke:#ff9900,stroke-width:2px,color:#fff
+    style E fill:#ff9900,stroke:#232f3e,stroke-width:2px,color:#000
+```
+
+---
+
+## 📍 Current Topic Focus: Welcome to AWS Cloud Practitioner Essentials
+**Date Studied:** December 28, 2026 | **Instructors:** Rudy Chetty, Morgan Willis & Alan Meridian
+
+Right now, I am mastering the foundational mechanics of cloud computing—specifically how AWS replaces rigid, expensive physical data centers with flexible, on-demand infrastructure.
 
 ### 🎯 What I Mastered in This Lesson
-1. **The Client-Server Handshake:** How user devices (clients) communicate with cloud virtual machines (servers) through a strict *Request → Validate → Respond* cycle.
-2. **Elasticity & Pay-As-You-Go:** Why buying physical servers for maximum peak traffic wastes money, and how AWS lets businesses scale up during traffic spikes and shut down resources immediately afterward.
-3. **Workload-Specific Compute:** Matching specialized AWS server hardware to the exact job—just like choosing the right kitchen appliance or vehicle for a specific task.
+1. **The Client-Server Handshake:** How user devices (clients) interact with AWS virtual servers through a strict *Request ➡️ Validate ➡️ Respond* cycle.
+2. **Elasticity & Pay-As-You-Go:** Why staffing 10 baristas all day (or buying physical servers for peak Black Friday traffic) wastes money, and how AWS lets you provision and deprovision resources instantly.
+3. **Workload-Specific Compute:** Matching specialized AWS server hardware to the exact job—just like a coffee shop uses different machines for espresso, steamed milk, and blended drinks.
 
 ---
 
-## 🗂️ How This Repository Is Organized
-* `Welcome to AWS Cloud Practitioner Essentials.md` — My 3-page deep-dive lesson notes, diagrams, and real-world translations.
-* `Module-1-Summary.md` — My 2-page rapid revision sheet and exam trap checklist.
+## 🗂️ Repository File Guide
+* `Welcome to AWS Cloud Practitioner Essentials.md` — My 3-page deep-dive lesson notes with sequence & scaling diagrams.
+* `Module-1-Summary.md` — My 2-page rapid revision sheet with decision trees.
 * `Module-1-Exercises.md` — 20 scenario-based practice questions with hidden collapsible answers.
 
----
-
-## 🗺️ My Learning Checklist
-- [x] **Lesson 1:** Cloud Introduction & Client-Server Basics *(Completed: Dec 28, 2026)*

@@ -32,6 +32,7 @@
 ## Further Reading & Videos
 - [AWS Cloud Practitioner Essentials (Skill Builder)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
 
+<<<<<<< HEAD
 ```mermaid
 sequenceDiagram
     participant C as Customer (Client)
@@ -40,3 +41,5 @@ sequenceDiagram
     S->>S: 2. Validates permissions & payment
     S-->>C: 3. Returns response (delivers coffee)
 ```
+=======
+>>>>>>> 87559f3 (Add Module 1 README.me)
