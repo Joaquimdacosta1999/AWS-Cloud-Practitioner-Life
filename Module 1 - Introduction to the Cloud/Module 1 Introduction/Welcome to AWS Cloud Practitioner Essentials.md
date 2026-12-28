@@ -7,6 +7,8 @@
 ## Learning Objective
 - Describe the client-server model at a fundamental level.
 
+![Client-server coffee shop analogy](../images/AWS‍‌‌‌‌%20Cloud‍‍‍‍%20Practitioner‌‌‌‌‌‍%20Essentials.‍‌‍‌‌‌.png)
+
 ## Core Concepts
 
 ### 1. The Client-Server Model
