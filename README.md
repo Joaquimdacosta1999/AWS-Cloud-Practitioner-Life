@@ -10,7 +10,7 @@ My personal study journal, notes, real-life examples, and hands-on labs for the 
 
 | # | Module | Status |
 |---|--------|--------|
-| 1 | Module 1 - Introduction to the Cloud | In Progress |
+| 1 | [Module 1 - Introduction to the Cloud](<Module 1 - Introduction to the Cloud/README.md>) | In Progress |
 | 2 | Module 2 - Compute in the Cloud | Not Started |
 | 3 | Module 3 - Exploring Compute Services | Not Started |
 | 4 | Module 4 - Going Global | Not Started |
