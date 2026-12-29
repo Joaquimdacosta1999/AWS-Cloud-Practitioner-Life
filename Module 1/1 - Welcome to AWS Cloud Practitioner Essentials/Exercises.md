@@ -1,5 +1,10 @@
 # 🧠 Joaquim's 20-Question Practice Lab: Cloud Introduction
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
+[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
+[![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
+
 Use the architecture diagram below as a visual hint while working through the 20 scenarios. Click **"Click to see answer"** under each question to reveal the solution.
 
 ```mermaid
