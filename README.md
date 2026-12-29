@@ -55,7 +55,17 @@ flowchart LR
 
 ## 📚 11-Module Curriculum Roadmap
 
-1. **[Module 1 — Cloud Introduction](./Module%201%20-%20Introduction%20to%20the%20Cloud)** *(In Progress — 13%)*: Client-server architecture, elastic scaling vs. on-premises waste, and workload-specific compute.
+<details>
+  <summary><b>Module 1 — Cloud Introduction</b>: Client-server architecture, elastic scaling vs. on-premises waste, and workload-specific compute.</summary>
+  <br>
+
+  - [Welcome to AWS Cloud Practitioner Essentials](./Module%201/1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/)
+  - [Benefits of the AWS Cloud](./Module%201/2%20-%20The%20AWS%20Cloud/)
+  - Introduction to AWS Global Infrastructure
+  - The AWS Shared Responsibility Model
+
+</details>
+
 2. **Module 2 — Cloud Compute** *(Up Next)*: Virtual servers, instance lifecycle, and core compute mechanics.
 3. **Module 3 — Compute Services** *(Planned)*: Containers, serverless execution, and managed compute options.
 4. **Module 4 — Global Infrastructure** *(Planned)*: Regions, Availability Zones, and edge delivery.

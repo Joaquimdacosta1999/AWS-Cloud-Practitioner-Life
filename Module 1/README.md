@@ -33,9 +33,9 @@ flowchart LR
 
 | # | Topic Section | Status | Study Notes & Resources |
 | :--- | :--- | :---: | :--- |
-| **1** | **Module 1 Introduction** | ✅ Done | [Welcome to AWS Cloud Practitioner Essentials.md](./Module%201%20Introduction/Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md) |
-| **2** | **The AWS Cloud** | ⏳ Next | *Coming soon — Client-server deep dive, deployment models & benefits* |
-| **3** | **Cloud in Real Life** | 🔒 Pending | *Coming soon — Real-world business migration stories* |
+| **1** | **1 - Welcome to AWS Cloud Practitioner Essentials** | ✅ Done | [Welcome to AWS Cloud Practitioner Essentials.md](./Module%201%20Introduction/Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md) |
+| **2** | **2 - The AWS Cloud** | ⏳ Next | *Coming soon — Client-server deep dive, deployment models & benefits* |
+| **3** | **3 - Cloud in Real Life** | 🔒 Pending | *Coming soon — Real-world business migration stories* |
 | **4** | **Module 1 Conclusion** | 🔒 Pending | *Coming soon — End-of-module knowledge check & wrap-up* |
 
 ---
