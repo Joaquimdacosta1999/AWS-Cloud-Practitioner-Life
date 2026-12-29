@@ -1,13 +1,9 @@
 # ☁️ Module 1: Introduction to the Cloud
-
-![Exam](https://img.shields.io/badge/Exam-CLF--C02-FF9900?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-Module%201%20of%2011-blue?style=for-the-badge)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
 [![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
-[![AWS Skill Builder](https://img.shields.io/badge/AWS-Skill%20Builder-FF9900?style=for-the-badge)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
+
 
 **Author:** Joaquim  
 **Course:** AWS Cloud Practitioner Essentials (AWS Skill Builder)  
