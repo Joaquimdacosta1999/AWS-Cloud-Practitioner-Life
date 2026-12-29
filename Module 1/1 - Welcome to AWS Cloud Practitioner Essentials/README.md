@@ -13,6 +13,17 @@ Howzit! I'm **Joaquim**, and this repository is my personal cloud engineering lo
 
 ---
 
+## 📊 Section Progress & Navigation
+
+| File | Purpose | Study Time | Status |
+| :--- | :--- | :--- | :--- |
+| 📄 **[README.md](README.md)** | High-level dashboard & learning map | 2 mins | ✅ Done |
+| 📘 **[Welcome to AWS Cloud Practitioner Essential](./Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md)** | Deep-dive notes, analogies & exam traps | 15 mins | ✅ Done |
+| ⚡ **[Summary](./Summary.md)** | Rapid 2-page CLF-C02 exam cheat sheet | 5 mins | ✅ Done |
+| 🧠 **[Practice](Exercises.md)** | 20 scenario-based questions with hidden answers | 15 mins | ✅ Done |
+
+---
+
 ## 🗺️ My Certification Architecture Map
 ```mermaid
 flowchart LR
