@@ -7,10 +7,12 @@
 ![License](https://shields.io)
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![X](https://shields.io)](https://x.com)
+[![X](https://shields.io)](https://x.com_)
 [![Instagram](https://shields.io)](https://instagram.com)
-[![GitHub](https://shields.io)](https://github.com/Joaquimdacosta1999)
+[![GitHub](https://shields.io)](https://github.com)
 [![AWS Skill Builder](https://shields.io)](https://skillbuilder.aws)
+
+
 
 ---
 
