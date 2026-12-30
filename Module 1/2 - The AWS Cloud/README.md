@@ -11,7 +11,7 @@
 
 ## 📂 Section Topics & Navigation
 
-1. **📘 [1. The AWS Cloud Intro (What is Cloud Computing?)](./The%20AWS%20Cloud%20Intro/)**
+1. **📘 [1. The AWS Cloud Intro (What is Cloud Computing?)](./The%20AWS%20Cloud%20Intro/The%20AWS%20Cloud.md)**
    * Covers the four cloud pillars, Amazon's origin story, and **Cloud vs. On-Premises vs. Hybrid** deployments.
    * **Quick Links:** [Topic README](./The%20AWS%20Cloud%20Intro/README.md) • [Deep-Dive Notes](./The%20AWS%20Cloud%20Intro/The%20AWS%20Cloud.md) • [Summary](./The%20AWS%20Cloud%20Intro/Summary.md) • [20 Exercises](./The%20AWS%20Cloud%20Intro/Exercises.md)
 

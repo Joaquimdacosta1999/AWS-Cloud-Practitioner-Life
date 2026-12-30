@@ -54,15 +54,31 @@ flowchart LR
 ## 📚 11-Module Curriculum Roadmap
 
 <details>
-  <summary><b>Module 1 — Cloud Introduction</b>: Client-server architecture, elastic scaling vs. on-premises waste, and workload-specific compute.</summary>
-  <br>
+<summary><b>Module 1 — Cloud Introduction</b>:</summary>
+<br>
 
-  - [Welcome to AWS Cloud Practitioner Essentials](./Module%201/1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/)
-  - [Benefits of the AWS Cloud](./Module%201/2%20-%20The%20AWS%20Cloud/)
-  - Introduction to AWS Global Infrastructure
-  - The AWS Shared Responsibility Model
+<ul>
+  <li><a href="./Module%201/1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/">Welcome to AWS Cloud Practitioner Essentials</a></li>
+  <li>
+  
+  <details>
+      <summary><a href="./Module%201/2%20-%20The%20AWS%20Cloud/">The AWS Cloud</a>
+      </summary>
+      <ul>
+        <li><a href="./Module 1/2 - The AWS Cloud/The AWS Cloud Intro/">What is Cloud COmputing</a></li>
+        <li><a href="./Module 1/2 - The AWS Cloud/Benefits of the AWS Cloud/">Benefits of the AWS Cloud</a></li>
+        <li><a href="./Module 1/2 - The AWS Cloud/Benefits of the AWS Cloud/">Introduction to AWS Global Infrastructure</a></li>
+        <li><a href="./Module 1/2 - The AWS Cloud/The AWS Shared Responsability Modeal/">The AWS Shared Responsability Modeal</a></li>
+      </ul>
+    </details>
+
+  </li>
+  <li><a href="#"></a>Cloud in Real Life</li>
+  <li><a href="#"></a>Module 1 Clonclusion</li>
+</ul>
 
 </details>
+
 
 2. **Module 2 — Cloud Compute** *(Up Next)*: Virtual servers, instance lifecycle, and core compute mechanics.
 3. **Module 3 — Compute Services** *(Planned)*: Containers, serverless execution, and managed compute options.
