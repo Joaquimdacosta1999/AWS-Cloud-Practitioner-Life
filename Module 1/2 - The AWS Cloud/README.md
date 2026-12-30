@@ -1,55 +1,38 @@
-# ☁️ Module 1: The AWS Cloud — What is Cloud Computing?
+# ☁️ Module 1 — Section 2: The AWS Cloud
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
 [![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
-
-> **I’m Joaquim.** Welcome to my **AWS Cloud Practitioner (CLF-C02)** learning log. In this section, I break down the core definition of cloud computing, how Amazon evolved from an online bookstore into a global cloud pioneer, and how businesses choose between **Cloud**, **On-Premises**, and **Hybrid** deployments.
-
----
-
-## 📊 Section Progress & Navigation
-
-| File | Purpose | Study Time | Status |
-| :--- | :--- | :--- | :--- |
-| 📄 **[README.md](README.md)** | High-level dashboard & learning map | 3 mins | ✅ Done |
-| 📘 **[What-is-Cloud-Computing.md](./The%20AWS%20Cloud.md)** | Deep-dive notes, analogies & exam traps | 15 mins | ✅ Done |
-| ⚡ **[Summary-Revision.md](./Summary.md)** | Rapid 2-page CLF-C02 exam cheat sheet | 5 mins | ✅ Done |
-| 🧠 **[Practice-Questions.md](./Exercises.md)** | 20 scenario-based questions with hidden answers | 20 mins | ✅ Done |
+**Howzit! I'm Joaquim.** Welcome to the central hub for **Section 2: The AWS Cloud** in my **CLF-C02** study repository. This section covers the core building blocks of cloud computing—from how AWS defines the cloud and deployment models to the six business advantages that drive cloud adoption.
 
 ---
 
-## 🗺️ How This Lesson Connects to the Bigger Picture
+## 📂 Section Topics & Navigation
+
+1. **📘 [1. The AWS Cloud Intro (What is Cloud Computing?)](./The%20AWS%20Cloud%20Intro/)**
+   * Covers the four cloud pillars, Amazon's origin story, and **Cloud vs. On-Premises vs. Hybrid** deployments.
+   * **Quick Links:** [Topic README](./The%20AWS%20Cloud%20Intro/README.md) • [Deep-Dive Notes](./The%20AWS%20Cloud%20Intro/The%20AWS%20Cloud.md) • [Summary](./The%20AWS%20Cloud%20Intro/Summary.md) • [20 Exercises](./The%20AWS%20Cloud%20Intro/Exercises.md)
+
+2. **🚀 [2. Benefits of the AWS Cloud](./Benefits%20of%20the%20AWS%20Cloud/)**
+   * Breaks down the **Six Key Benefits of Cloud Computing**, CapEx vs. OpEx, elasticity, and global reach.
+   * **Quick Links:** [Topic README](./Benefits%20of%20the%20AWS%20Cloud/README.md) • [Deep-Dive Notes](./Benefits%20of%20the%20AWS%20Cloud/Benefits-of-the-AWS-Cloud.md) • [Summary](./Benefits%20of%20the%20AWS%20Cloud/Summary.md) • [20 Exercises](./Benefits%20of%20the%20AWS%20Cloud/Exercises.md)
+
+---
+
+## 🗺️ Section Learning Flow
 
 ```mermaid
 flowchart LR
-    A[🏢 Early 2000s Amazon.com<br/>Internal Scaling Challenges] --> B[💡 2003–2006 AWS Launch<br/>SQS, S3 & EC2]
-    B --> C[☁️ Core Cloud Definition<br/>On-Demand + Internet + Pay-As-You-Go]
-    C --> D{🎯 Deployment Strategy}
-    D --> E[☁️ Cloud-Based<br/>All-in on AWS]
-    D --> F[🖥️ On-Premises<br/>Private Data Center]
-    D --> G[🔄 Hybrid<br/>Best of Both Worlds]
+    S1[🏁 Module 1 Intro] --> T1[📘 Topic 1: The AWS Cloud Intro<br/>What is Cloud + Deployment Models]
+    T1 --> T2[🚀 Topic 2: Benefits of the AWS Cloud<br/>6 Key Advantages + CapEx vs OpEx]
+    T2 --> S3[🌍 Next: AWS Global Infrastructure]
 
-    style C fill:#FF9900,stroke:#232F3E,stroke-width:2px,color:#000
-    style D fill:#232F3E,stroke:#FF9900,stroke-width:2px,color:#fff
+    style T1 fill:#232F3E,stroke:#FF9900,stroke-width:2px,color:#fff
+    style T2 fill:#FF9900,stroke:#232F3E,stroke-width:2px,color:#000
 ```
 
 ---
 
-## 🎯 Core Learning Objectives
-* **Define cloud computing** using the four official AWS pillars.
-* **Trace AWS's origin story** from internal e-commerce tooling to public cloud services.
-* **Compare and contrast** the three cloud deployment models: **Cloud**, **On-Premises**, and **Hybrid**.
-
----
-
-## 💡 Joaquim’s Top 3 Takeaways
-1. **Cloud isn't magic—it's someone else's data center:** Every file in Amazon S3 or virtual server in EC2 still lives on physical hardware with redundant power, cooling, and security. You just rent it via your browser instead of buying it upfront.
-2. **Elasticity saves cash:** Just like topping up prepaid electricity or mobile data instead of buying a power station, **pay-as-you-go** means you stop paying the second you delete or deprovision resources.
-3. **Hybrid is the real-world default for big enterprises:** Many South African banks and local charities keep sensitive data on-premises for strict POPIA/data residency compliance while bursting to AWS for heavy analytics or seasonal traffic spikes.
-
----
-
-⬅️ **Previous:** [Module 1 Introduction](../1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/) | ➡️ **Next:** [Benefits of the AWS Cloud](../)
+⬅️ **Previous:** [Module 1 Introduction](../) | ➡️ **Next:** [Introduction to AWS Global Infrastructure](../2%20-%20The%20AWS%20Cloud/Benefits%20of%20the%20AWS%20Cloud/)
