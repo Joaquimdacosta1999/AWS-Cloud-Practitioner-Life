@@ -1,0 +1,2 @@
+- [x] **Chapter 12: Customer Enablement** — [View Wiki Page](https://github.com/wiki/12-Customer-Enablement) (Issue #23)
+- [x] **Chapter 14: Databases** — [View Wiki Page](https://github.com/wiki/14-Databases) (Issue #27)
