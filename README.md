@@ -23,6 +23,8 @@ Rather than treating certification prep as passive video watching, this reposito
 * 📚 [Exam Domains & Study Docs](./docs) — CLF-C02 domain weights & exam readiness notes
 * 🛠️ [4 Hands-On AWS Projects](./projects) — Practical cloud builds & zero-spend billing setup
 * 🤝 [Contributing & Workflow](./CONTRIBUTING.md) — How this repository is structured & maintained
+* ⚙️ [Everyday Git CLI Workflow](./WORKFLOW.md) — 3-stage issue-to-PR study process
+
 
 ---
 
@@ -71,11 +73,10 @@ flowchart LR
         <li><a href="./Module 1/2 - The AWS Cloud/The AWS Shared Responsability Modeal/">The AWS Shared Responsability Modeal</a></li>
       </ul>
     </details>
-
-  </li>
-  <li><a href="#"></a>Cloud in Real Life</li>
-  <li><a href="#"></a>Module 1 Clonclusion</li>
-</ul>
+        </li>
+        <li><a href="./Module%201%20-%20The%20AWS%20Cloud/Cloud%20in%20Real%20Life/README.md">Cloud in Real Life</a></li>
+        <li><a href="./Module%201%20-%20The%20AWS%20Cloud/Module%201%20Conclusion/README.md">Module 1 Conclusion</a></li>
+    </ul>
 
 </details>
 
@@ -104,17 +105,17 @@ Every module follows a consistent, recruiter-readable engineering format:
 
 ## 📂 Repository Architecture
 
-```text
 AWS-Cloud-Practitioner-Life/
-├── Module 1 - Introduction to the Cloud/   # Active module notes, diagrams & quizzes
-│   ├── Module 1 Introduction/              # Lesson deep-dives & Mermaid workflows
-│   ├── images/                             # Custom architecture graphics & screenshots
-│   └── README.md                           # Module-level progress & takeaways
-├── docs/                                   # CLF-C02 exam domain guides
-├── projects/                               # 4 hands-on AWS lab implementations
-├── PROGRESS.md                             # Chronological study log & milestone tracker
-└── README.md                               # Portfolio landing page
-```
+├── Module 1 - The AWS Cloud/    # Active module notes, diagrams & quizzes
+│   ├── Cloud in Real Life/      # Deep dives, Mermaid workflows & 20-Q labs
+│   └── README.md                # Module-level progress & takeaways
+├── docs/                        # CLF-C02 exam domain guides
+├── projects/                    # 4 hands-on AWS lab implementations
+├── CONTRIBUTING.md              # Repository contribution standards
+├── PROGRESS.md                  # Chronological study log & milestone tracker
+├── WORKFLOW.md                  # 3-stage Git & GitHub CLI study workflow
+└── README.md                    # Portfolio landing page
+
 
 ---
 
