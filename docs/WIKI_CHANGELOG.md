@@ -1,2 +1,3 @@
 - [x] **Chapter 11: Compute** — [View Wiki Page](https://github.com) (Issue #21)
 - [x] **Chapter 12: Customer Enablement** — [View Wiki Page](https://github.com) (Issue #19)
+- [x] **Chapter 12: Customer Enablement** — [View Wiki Page](https://github.com) (Issue #23)
