@@ -26,12 +26,12 @@ flowchart LR
 
 ---
 
-### 📈 Curriculum & Skill Tracker
+### 📚 Curriculum & Skill Tracker
 
 | Module | Focus Area | Key Concepts & AWS Services | Status | Notes / Labs |
-| :--- | :--- | :--- | :---: | :---: |
-| **Module 1** | **Introduction to the Cloud** | Cloud Computing Fundamentals, Deployment Models (Cloud, Hybrid, On-Prem), Global Infrastructure, Shared Responsibility Model | 🟡 **In Progress (25%)** | [View Notes](./module-1-notes.md) |
-| **Module 2** | **Compute in the Cloud** | Amazon EC2, Instance Types, Auto Scaling, Elastic Load Balancing (ELB), AWS Lambda | ⚪ Upcoming | — |
+| :--- | :--- | :--- | :--- | :--- |
+| **Module 1** | **Introduction to the Cloud** | Cloud Computing Fundamentals, Deployment Models (Cloud, Hybrid, On-Prem), Global Infrastructure, Shared Responsibility Model | 🟢 **Completed (100%)** | [View Notes](./Module%201/) |
+| **Module 2** | **Compute in the Cloud** | Amazon EC2, Instance Types, Auto Scaling, Elastic Load Balancing (ELB), AWS Lambda | 🟡 **In Progress (0%)** | — |
 | **Module 3** | **Global Infrastructure & Reliability** | Regions, Availability Zones (AZs), Edge Locations, AWS CloudFront, Route 53 | ⚪ Upcoming | — |
 | **Module 4** | **Networking** | Amazon VPC, Subnets, Internet Gateways, Security Groups, Network ACLs | ⚪ Upcoming | — |
 | **Module 5** | **Storage & Databases** | Amazon S3, EBS, EFS, Amazon RDS, DynamoDB, Redshift | ⚪ Upcoming | — |
@@ -39,6 +39,4 @@ flowchart LR
 | **Module 7** | **Monitoring & Analytics** | Amazon CloudWatch, AWS Trusted Advisor | ⚪ Upcoming | — |
 | **Module 8** | **Pricing & Support** | AWS Pricing Calculator, Total Cost of Ownership (TCO), AWS Organizations, Support Plans | ⚪ Upcoming | — |
 | **Module 9** | **Migration & Innovation** | AWS Cloud Adoption Framework (CAF), AWS Snow Family, Well-Architected Framework | ⚪ Upcoming | — |
-| **Module 10**| **Cloud Practitioner Essentials** | Exam Readiness, Practice Assessments & Architecture Review | ⚪ Upcoming | — |
-
----
+| **Module 10** | **Cloud Practitioner Essentials** | Exam Readiness, Practice Assessments & Architecture Review | ⚪ Upcoming | — |
