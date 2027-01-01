@@ -2,3 +2,4 @@
 - [x] **Chapter 12: Customer Enablement** — [View Wiki Page](https://github.com) (Issue #19)
 - [x] **Chapter 12: Customer Enablement** — [View Wiki Page](https://github.com) (Issue #23)
 - [x] **Chapter 13: Containers** — [View Wiki Page](https://github.com/wiki/13-Containers) (Issue #25)
+- [x] **Chapter 14: Databases** — [View Wiki Page](https://github.com/wiki/14-Databases) (Issue #25)
