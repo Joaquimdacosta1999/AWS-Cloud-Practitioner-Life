@@ -14,6 +14,14 @@
 ---
 ## 📖 Detailed Lesson Notes
 
+### Overview of Amazon Web Services
+
+Amazon Web Services offers a broad set of global cloud-based products including compute,
+storage, databases, analytics, networking, mobile, developer tools, management tools, IoT,
+security, and enterprise applications: on-demand, available in seconds, with pay-as-you-go pricing.
+From data warehousing to deployment tools, directories to content delivery, over 200 AWS services
+are available.
+
 
 ### 1. How the Client-Server Model Works(Request ➡️ Validate ➡️ Respond)
 Every time you browse a website, stream video, or use a mobile app, two main components interact behind the scenes: a **client** and a **server**.

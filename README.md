@@ -14,7 +14,7 @@
 
 ## 👋 Welcome to My Cloud Engineering Logbook
 
-Howzit! I'm **Joaquim Costa**, building my cloud engineering foundation from the ground up toward the **AWS Certified Cloud Practitioner (CLF-C02)** credential by **March 2027**.
+I'm **Joaquim Costa**, building my cloud engineering foundation from the ground up toward the **AWS Certified Cloud Practitioner (CLF-C02)** credential by **March 2027**.
 
 Rather than treating certification prep as passive video watching, this repository serves as my **living architecture portfolio**. For every module, I break down abstract AWS concepts into real-world business scenarios—from handling Black Friday e-commerce spikes to securing mobile banking APIs—backed by visual Mermaid diagrams, exam trap alerts, and hands-on AWS labs.
 
