@@ -1,7 +1,7 @@
 # ⚡ Rapid Revision Sheet: What is Cloud Computing?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -61,3 +61,12 @@ flowchart LR
 * **Need 2,000 TB today and 0 TB tomorrow?** $\rightarrow$ **Amazon S3 + Pay-as-you-go**.
 * **Charity/Bank must keep sensitive records in-country, but needs cloud scaling for seasonal spikes?** $\rightarrow$ **Hybrid deployment**.
 * **Why do AWS data centers exist?** $\rightarrow$ To house physical servers with **redundant power, cooling, and security** so customers don't have to manage infrastructure.
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [The AWS Cloud.md](./The%20AWS%20Cloud.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Topic:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md)
+* 📖 **AWS Service Bible Wiki:** [03. Cloud Deployment Models](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/03-Types-of-Cloud-Computing-Deployment-Models)

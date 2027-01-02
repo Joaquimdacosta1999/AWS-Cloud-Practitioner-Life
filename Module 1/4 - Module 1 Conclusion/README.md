@@ -1,7 +1,7 @@
 # 🏁 Module 1.4: Module 1 Conclusion — Assessment & Module Summary
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -45,3 +45,4 @@ flowchart LR
 - [⬅️ Back to Module 1 Overview](../README.md)
 - [🏠 Repository Home](../../README.md)
 - [📊 View Overall Progress](../../PROGRESS.md)
+- [📖 Companion Wiki: AWS Service Bible Home](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

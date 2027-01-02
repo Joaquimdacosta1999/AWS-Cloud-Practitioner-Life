@@ -1,5 +1,7 @@
+# ⚡ Rapid Revision Summary: Benefits of the AWS Cloud
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -54,3 +56,13 @@ flowchart TD
     style A4 fill:#FF9900,stroke:#232F3E,color:#000
     style A5 fill:#FF9900,stroke:#232F3E,color:#000
     style A6 fill:#FF9900,stroke:#232F3E,color:#000
+```
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [Benefits of the AWS Cloud.md](./Benefits%20of%20the%20AWS%20Cloud.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Topic:** [Introduction to AWS Global Infrastructure](../Introduction%20to%20AWS%20Global%20Infrastructure/README.md)
+* 📖 **AWS Service Bible Wiki:** [02. Six Advantages of Cloud Computing](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/02-Six-Advantages-of-Cloud-Computing)

@@ -1,7 +1,7 @@
 # 🧪 Active Recall Lab: 20 Scenario-Based Practice Questions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -345,3 +345,4 @@ A Seattle-based e-commerce company finds that shoppers in Europe and Asia experi
 * 📚 **Full Lesson Breakdown:** [Deep-Dive Lesson Notes](./Module%201%20Conclusion.md)
 * ⚡ **Rapid Revision:** [Condensed Summary](./Summary.md)
 * ⬅️ **Previous Topic:** [Cloud in Real Life](../3%20-%20Cloud%20in%20Real%20Life/README.md)
+* 📖 **AWS Service Bible Wiki:** [Part I — Cloud Foundations (Ch. 01–04)](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

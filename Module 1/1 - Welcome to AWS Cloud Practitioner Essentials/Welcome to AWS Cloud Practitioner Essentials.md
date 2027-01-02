@@ -80,7 +80,7 @@ To understand why businesses leave physical data centers behind, look at how cap
 
 To appreciate cloud computing, it helps to look at the challenges of running a **traditional on-premises data center**.
 
-#### The Old Way: Over-Provisioning
+### The Old Way: Over-Provisioning
 Suppose a coffee shop experiences a huge morning rush between 7:00 AM and 9:00 AM, requiring five baristas working at full speed. By 2:00 PM, only two customers walk in per hour. 
 * In a traditional data center, companies had to buy, install, and power enough physical servers to survive their busiest possible day (like Black Friday).
 * During normal weeks, 70% to 80% of that expensive hardware sat completely idle—yet the business still paid for electricity, cooling, floor space, and upfront hardware costs.
@@ -152,3 +152,12 @@ mindmap
 > **Trap #1 (Order of Operations):** A server **never** sends data before verifying permissions.  
 > **Trap #2 (Billing Stoppage):** On AWS, you do not pay monthly penalties when shutting down on-demand instances—charges stop immediately upon deprovisioning.
 
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Section:** [2 - The AWS Cloud](../2%20-%20The%20AWS%20Cloud/README.md)
+* 🗺️ **Module Dashboard:** [Module 1 README](../README.md)
+* 📖 **AWS Service Bible Wiki:** [01. Introduction & What is Cloud Computing](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing)

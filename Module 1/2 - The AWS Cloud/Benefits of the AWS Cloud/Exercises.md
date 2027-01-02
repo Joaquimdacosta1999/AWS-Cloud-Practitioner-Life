@@ -1,7 +1,7 @@
 # 🧠 Practice Exercises: Benefits of the AWS Cloud Questions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -246,3 +246,127 @@ An online gaming studio wants players in Johannesburg, London, and São Paulo to
 Which of the following is an example of **Capital Expenditure (CapEx)** rather than **Operational Expenditure (OpEx)**?
 
 * **A)** Paying per gigabyte of data stored in Amazon S3 this month
+* **B)** Paying a monthly AWS Lambda bill based on function invocations
+* **C)** Purchasing 50 physical rack servers and a diesel generator upfront for a private data center
+* **D)** Paying hourly for an on-demand Amazon EC2 instance during a load test
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: C — Purchasing 50 physical rack servers and a diesel generator upfront for a private data center**
+
+**Explanation:** **CapEx (Capital Expenditure)** is paying large upfront costs for physical assets before you know how much capacity you will actually use. Options A, B, and D are all **OpEx (variable expense)**.
+</details>
+
+---
+
+### Question 15 (Scenario)
+A retail company previously waited 10 weeks to procure, ship, rack, and configure a test server for a new feature. After moving to AWS, developers spin up the exact same environment in 3 minutes and tear it down an hour later. Which of the 6 AWS Cloud benefits does this illustrate?
+
+* **A)** Benefit from massive economies of scale
+* **B)** Increase speed and agility
+* **C)** Go global in minutes
+* **D)** Stop spending money running and maintaining data centers
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Increase speed and agility**
+
+**Explanation:** Reducing resource provisioning time from weeks to minutes dramatically increases organizational **speed and agility** and lowers the cost of experimentation.
+</details>
+
+---
+
+### Question 16 (Scenario)
+An engineering team spends 40% of its week replacing failed hard drives, managing server room air conditioning, and negotiating power contracts instead of building customer features. Moving to AWS eliminates this work under which benefit?
+
+* **A)** Stop spending money running and maintaining data centers
+* **B)** Go global in minutes
+* **C)** Benefit from massive economies of scale
+* **D)** Trade upfront expense for variable expense
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: A — Stop spending money running and maintaining data centers**
+
+**Explanation:** AWS calls racking, stacking, powering, and cooling servers *"undifferentiated heavy lifting."* Offloading it to AWS lets teams focus on projects that differentiate their business.
+</details>
+
+---
+
+### Question 17 (Multiple Choice)
+How does AWS achieve **massive economies of scale** that individual companies cannot match on their own?
+
+* **A)** By requiring every customer to sign a 10-year fixed hardware contract
+* **B)** By aggregating the usage of hundreds of thousands of customers to lower hardware/energy costs and passing savings on via lower pay-as-you-go prices
+* **C)** By limiting all customers to a single AWS Region
+* **D)** By eliminating encryption to save CPU cycles
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — By aggregating the usage of hundreds of thousands of customers to lower costs and passing savings on via lower pay-as-you-go prices**
+
+**Explanation:** Aggregated global usage allows AWS to achieve much lower variable costs than any single organization could achieve alone.
+</details>
+
+---
+
+### Question 18 (True / False)
+**True or False:** "Stop guessing capacity" means you must always buy extra servers ahead of time so your website never crashes during unexpected traffic spikes.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: False**
+
+**Explanation:** Buying extra servers ahead of time is **over-provisioning** (guessing capacity). On AWS, you scale capacity up and down automatically in minutes based on real-time demand.
+</details>
+
+---
+
+### Question 19 (Scenario)
+A South African fintech startup launches in Cape Town (`af-south-1`) and then expands to customers in London and Singapore in a single afternoon with minimal latency. Which AWS benefit enabled this?
+
+* **A)** Stop guessing capacity
+* **B)** Go global in minutes
+* **C)** Trade upfront expense for variable expense
+* **D)** Benefit from massive economies of scale
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Go global in minutes**
+
+**Explanation:** Deploying workloads across multiple AWS Regions worldwide in just a few clicks puts applications physically closer to international users, reducing latency at minimal cost.
+</details>
+
+---
+
+### Question 20 (Multiple Choice)
+Which statement best summarizes the difference between **over-provisioning** and **under-provisioning** in a traditional data center?
+
+* **A)** Over-provisioning wastes money on idle hardware; under-provisioning causes poor performance or outages when demand exceeds capacity.
+* **B)** Over-provisioning only applies to AWS S3; under-provisioning only applies to EC2.
+* **C)** Both terms describe paying only for what you use.
+* **D)** Under-provisioning wastes money on unused servers; over-provisioning causes slow response times.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: A — Over-provisioning wastes money on idle hardware; under-provisioning causes poor performance or outages when demand exceeds capacity.**
+
+**Explanation:** Traditional hardware capacity planning forces an impossible trade-off between paying for idle capacity (over-provisioning) and disappointing customers during spikes (under-provisioning). Cloud elasticity eliminates both.
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [Benefits of the AWS Cloud.md](./Benefits%20of%20the%20AWS%20Cloud.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ⬅️ **Previous Topic:** [The AWS Cloud Intro](../The%20AWS%20Cloud%20Intro/README.md)
+* ➡️ **Next Topic:** [Introduction to AWS Global Infrastructure](../Introduction%20to%20AWS%20Global%20Infrastructure/README.md)
+* 📖 **AWS Service Bible Wiki:** [02. Six Advantages of Cloud Computing](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/02-Six-Advantages-of-Cloud-Computing)
