@@ -3,6 +3,7 @@
 ![Exam](https://img.shields.io/badge/Exam-CLF--C02-FF9900?style=for-the-badge)
 ![Progress](https://img.shields.io/badge/Progress-Module%201%20Complete%20(1%20of%2011)-10B981?style=for-the-badge)
 [![AWS Service Bible Wiki](https://img.shields.io/badge/Wiki-AWS%20Service%20Bible-232F3E?style=for-the-badge&logo=github&logoColor=FF9900)](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)
+[![Notion Study Hub](https://img.shields.io/badge/Notion-Study%20Hub-000000?logo=notion&logoColor=white)](https://gossamer-evergreen-ed5.notion.site/AWS-Cloud-Practitioner-Life-449996da223881a1842af774efb36251?source=copy_link)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
 [![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
