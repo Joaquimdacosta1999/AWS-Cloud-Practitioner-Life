@@ -1,4 +1,6 @@
 # 📖 AWS Service Bible Wiki Changelog
+[![Notion Study Hub](https://img.shields.io/badge/Notion-Study%20Hub-000000?logo=notion&logoColor=white)](https://gossamer-evergreen-ed5.notion.site/AWS-Cloud-Practitioner-Life-449996da223881a1842af774efb36251?source=copy_link)
+
 
 Tracks published chapters in the [AWS Service Bible GitHub Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki).
 
