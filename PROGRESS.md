@@ -1,123 +1,62 @@
-# ☁️ AWS Cloud Practitioner Life
+# 📊 AWS CLF-C02 Study Progress Log
 
 ![Exam](https://img.shields.io/badge/Exam-CLF--C02-FF9900?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-Module%201%20of%2011-blue?style=for-the-badge)
+![Modules Completed](https://img.shields.io/badge/Modules-1%20of%2011%20(9%25)-10B981?style=for-the-badge)
+![Wiki Chapters](https://img.shields.io/badge/Wiki%20Chapters-14%20of%2028%20(50%25)-232F3E?style=for-the-badge)
+[![AWS Service Bible Wiki](https://img.shields.io/badge/Wiki-AWS%20Service%20Bible-FF9900?style=for-the-badge)](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
-[![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
-[![AWS Skill Builder](https://img.shields.io/badge/AWS-Skill%20Builder-FF9900?style=for-the-badge)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
-
+**Learner:** Joaquim Costa | **Target Certification:** AWS Certified Cloud Practitioner (CLF-C02) | **Target Exam Date:** March 2027
 
 ---
 
-## 👋 Welcome to My Cloud Engineering Logbook
+## 📈 Overall Completion Snapshot
 
-I'm **Joaquim Costa**, building my cloud engineering foundation from the ground up toward the **AWS Certified Cloud Practitioner (CLF-C02)** credential by **March 2027**.
-
-Rather than treating certification prep as passive video watching, this repository serves as my **living architecture portfolio**. For every module, I break down abstract AWS concepts into real-world business scenarios—from handling Black Friday e-commerce spikes to securing mobile banking APIs—backed by visual Mermaid diagrams, exam trap alerts, and hands-on AWS labs.
-
-### 🧭 Quick Navigation
-* 📊 [Study Progress Log](./PROGRESS.md) — Daily study streak, completion metrics & milestone tracking
-* 📚 [Exam Domains & Study Docs](./docs) — CLF-C02 domain weights & exam readiness notes
-* 🛠️ [4 Hands-On AWS Projects](./projects) — Practical cloud builds & zero-spend billing setup
-* 🤝 [Contributing & Workflow](./CONTRIBUTING.md) — How this repository is structured & maintained
-* ⚙️ [Everyday Git CLI Workflow](./WORKFLOW.md) — 3-stage issue-to-PR study process
-
+| Track | Completed | Total | Progress | Status |
+| :--- | :---: | :---: | :---: | :---: |
+| **Course Modules (AWS Skill Builder)** | 1 | 11 | 9% | 🟢 Module 1 Complete |
+| **Module 1 Topics (4-Part Study Packages)** | 7 | 7 | 100% | ✅ Done |
+| **Module 1 Practice Questions** | 140 | 140 | 100% | ✅ Done (7 × 20 Qs) |
+| **AWS Service Bible Wiki Chapters** | 14 | 28 | 50% | 🟡 Active |
+| **Hands-On AWS Projects** | 0 | 4 | 0% | 🟡 Project 4 In Progress |
 
 ---
 
-## 🏗️ End-to-End Certification Architecture
+## 🗓️ Chronological Study Log & Releases
 
-```mermaid
-flowchart LR
-    subgraph P1["Phase 1: Foundations (Active 🟢)"]
-        M1["Mod 1–3:<br/>Cloud Intro & Compute"]
-    end
-    subgraph P2["Phase 2: Global & Network"]
-        M2["Mod 4–7:<br/>Regions, VPC, Storage & DBs"]
-    end
-    subgraph P3["Phase 3: Security & Cost"]
-        M3["Mod 8–11:<br/>AI, IAM, Governance & Billing"]
-    end
-    subgraph P4["Verification 🏆"]
-        Labs["4 Hands-On<br/>AWS Labs"] --> Cert(("CLF-C02<br/>Certified"))
-    end
-
-    P1 --> P2 --> P3 --> P4
-
-    style P1 fill:#1b3326,stroke:#10B981,stroke-width:2px,color:#fff
-    style Cert fill:#FF9900,stroke:#232F3E,stroke-width:2px,color:#000
-```
+| Day | Date | Milestone / Topic | Deliverables | Release / Reference |
+| :---: | :--- | :--- | :--- | :--- |
+| **Day 1** | 2026-12-28 | Repo Setup & Welcome to AWS Cloud Practitioner Essentials | Repo structure, Module 1 intro notes, summary, exercises | `v2026.12.28` |
+| **Day 2** | 2026-12-29 | The AWS Cloud Intro & Benefits of the AWS Cloud | Deep-dive notes, CapEx/OpEx & 6 benefits diagrams, exercises | `v2026.12.29` |
+| **Day 3** | 2026-12-30 | Introduction to AWS Global Infrastructure | Regions/AZs/Data Centers breakdown, HA vs. FT, exercises | `v2026.12.30` |
+| **Day 4** | 2026-12-31 | The AWS Shared Responsibility Model & Docs Playbooks | OF vs. IN security matrix, workflow playbooks, Wiki Chapters 1–14 | `v2026.12.31` |
+| **Day 5** | 2027-01-02 | Cloud in Real Life, Module 1 Conclusion & Full Module 1 Audit | Global e-commerce synthesis, 8-Q assessment walkthrough, full link/wiki/exercise audit | *Ready for Module 1 Release* |
 
 ---
 
-## 📚 11-Module Curriculum Roadmap
+## ✅ Module 1 Completion Breakdown (100%)
 
-<details>
-<summary><b>Module 1 — Cloud Introduction</b>:</summary>
-<br>
-
-<ul>
-  <li><a href="./Module%201/1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/">Welcome to AWS Cloud Practitioner Essentials</a></li>
-  <li>
-  
-  <details>
-      <summary><a href="./Module%201/2%20-%20The%20AWS%20Cloud/">The AWS Cloud</a>
-      </summary>
-      <ul>
-        <li><a href="./Module 1/2 - The AWS Cloud/The AWS Cloud Intro/">What is Cloud COmputing</a></li>
-        <li><a href="./Module 1/2 - The AWS Cloud/Benefits of the AWS Cloud/">Benefits of the AWS Cloud</a></li>
-        <li><a href="./Module 1/2 - The AWS Cloud/Benefits of the AWS Cloud/">Introduction to AWS Global Infrastructure</a></li>
-        <li><a href="./Module 1/2 - The AWS Cloud/The AWS Shared Responsability Modeal/">The AWS Shared Responsability Modeal</a></li>
-      </ul>
-    </details>
-        </li>
-        <li><a href="./Module%201%20-%20The%20AWS%20Cloud/Cloud%20in%20Real%20Life/README.md">Cloud in Real Life</a></li>
-        <li><a href="./Module%201/4%20-%20Module%201%20Conclusion/README.md">Module 1 Conclusion</a></li>
-    </ul>
-
-</details>
-
-
-2. **Module 2 — Cloud Compute** *(Up Next)*: Virtual servers, instance lifecycle, and core compute mechanics.
-3. **Module 3 — Compute Services** *(Planned)*: Containers, serverless execution, and managed compute options.
-4. **Module 4 — Global Infrastructure** *(Planned)*: Regions, Availability Zones, and edge delivery.
-5. **Module 5 — Networking** *(Planned)*: Virtual private clouds, routing, and secure connectivity.
-6. **Module 6 — Storage** *(Planned)*: Object, block, and file storage tiers.
-7. **Module 7 — Databases** *(Planned)*: Relational vs. NoSQL managed database engines.
-8. **Module 8 — AI & Analytics** *(Planned)*: Data pipelines, machine learning, and generative AI services.
-9. **Module 9 — Security** *(Planned)*: Shared responsibility model, IAM access control, and threat defense.
-10. **Module 10 — Governance** *(Planned)*: Auditing, monitoring, and compliance frameworks.
-11. **Module 11 — Pricing & Support** *(Planned)*: Cost calculators, billing alerts, and AWS support tiers.
+| Section | Topic | README | Deep-Dive Notes | Summary | 20 Exercises | Companion Wiki Chapter |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| **1.1** | [Welcome to AWS Cloud Practitioner Essentials](./Module%201/1%20-%20Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials/README.md) | ✅ | ✅ | ✅ | ✅ | [01. Intro & What is Cloud](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing) |
+| **1.2a** | [The AWS Cloud Intro (What is Cloud Computing?)](./Module%201/2%20-%20The%20AWS%20Cloud/The%20AWS%20Cloud%20Intro/README.md) | ✅ | ✅ | ✅ | ✅ | [01. Intro](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing) & [03. Deployment Models](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/03-Types-of-Cloud-Computing-Deployment-Models) |
+| **1.2b** | [Benefits of the AWS Cloud](./Module%201/2%20-%20The%20AWS%20Cloud/Benefits%20of%20the%20AWS%20Cloud/README.md) | ✅ | ✅ | ✅ | ✅ | [02. Six Advantages of Cloud](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/02-Six-Advantages-of-Cloud-Computing) |
+| **1.2c** | [Introduction to AWS Global Infrastructure](./Module%201/2%20-%20The%20AWS%20Cloud/Introduction%20to%20AWS%20Global%20Infrastructure/README.md) | ✅ | ✅ | ✅ | ✅ | [04. Global Infra & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance) |
+| **1.2d** | [The AWS Shared Responsibility Model](./Module%201/2%20-%20The%20AWS%20Cloud/The%20AWS%20Shared%20Responsibility%20Model/README.md) | ✅ | ✅ | ✅ | ✅ | [04. Global Infra & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance) |
+| **1.3** | [Cloud in Real Life](./Module%201/3%20-%20Cloud%20in%20Real%20Life/README.md) | ✅ | ✅ | ✅ | ✅ | [04. Global Infra & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance) |
+| **1.4** | [Module 1 Conclusion](./Module%201/4%20-%20Module%201%20Conclusion/README.md) | ✅ | ✅ | ✅ | ✅ | [Wiki Home (Part I: Ch. 01–04)](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki) |
 
 ---
 
-## 💡 How I Translate Theory into Architecture
+## 🎯 Upcoming Roadmap
 
-Every module follows a consistent, recruiter-readable engineering format:
-* **Visual System Flows:** Every architectural pattern is mapped using **Mermaid sequence diagrams, mindmaps, and decision trees** so complex cloud workflows can be understood in seconds.
-* **Real-World Analogies:** Abstract AWS terms are translated into tangible production scenarios—such as scaling virtual servers dynamically during flash sales instead of over-provisioning idle physical hardware.
-* **Active Recall Labs:** Each lesson concludes with collapsible self-test scenarios and **"Exam Trap Alerts"** highlighting common CLF-C02 pitfalls.
-
----
-
-## 📂 Repository Architecture
-
-AWS-Cloud-Practitioner-Life/
-├── Module 1 - The AWS Cloud/    # Active module notes, diagrams & quizzes
-│   ├── Cloud in Real Life/      # Deep dives, Mermaid workflows & 20-Q labs
-│   └── README.md                # Module-level progress & takeaways
-├── docs/                        # CLF-C02 exam domain guides
-├── projects/                    # 4 hands-on AWS lab implementations
-├── CONTRIBUTING.md              # Repository contribution standards
-├── PROGRESS.md                  # Chronological study log & milestone tracker
-├── WORKFLOW.md                  # 3-stage Git & GitHub CLI study workflow
-└── README.md                    # Portfolio landing page
-
+* **Next Up:** Module 2 — Cloud Compute (EC2, Instance Types, Pricing Models, Scaling)
+* **Wiki Next:** Chapters 15–28 (Developer Tools through Well-Architected Framework)
+* **Projects:** Complete Project 4 (Zero-Spend Budget Governance) & Project 1 (Cloud Migration Case Study)
 
 ---
 
-## 📄 License
-Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more details.
+## 🔗 Quick Navigation
+* 🏠 [Repository Home](./README.md)
+* ☁️ [Module 1 Dashboard](./Module%201/README.md)
+* 📖 [AWS Service Bible (GitHub Wiki)](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)
+* 🗺️ [CLF-C02 Domain-to-Wiki Map](./docs/CLF-C02-Domain-Map.md)

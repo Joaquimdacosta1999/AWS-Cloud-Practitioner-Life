@@ -139,3 +139,7 @@ gh release create v2027.01.01 "PROGRESS.md" --title "Day 5 (2027-01-01) — [Top
 * **Push & PR:** Commit + `gh pr create` with `Closes #<number>`
 * **Review & Merge:** Run `gh pr review --comment` → `gh pr merge --squash --delete-branch`
 * **Prep Tomorrow:** Create tomorrow's Issue and add to Project `#13`
+
+---
+
+* 🏠 [Repository Home](../README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

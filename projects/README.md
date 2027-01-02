@@ -14,3 +14,7 @@ Four practical, AWS Free Tier projects — one for each official **AWS Certified
 2. **Security and Compliance:** Secure an AWS account with Root MFA, zero root access keys, least-privilege IAM users/groups, CloudTrail logging, and S3 Block Public Access.
 3. **Cloud Technology and Services:** Deploy and host a live static website on Amazon S3 delivered globally over HTTPS with Amazon CloudFront.
 4. **Billing, Pricing, and Support:** Configure an AWS Zero-Spend Budget (`$0.01` threshold) with alert notifications and build an AWS Pricing Calculator cost comparison (On-Demand vs. Savings Plans vs. Spot).
+
+---
+
+* 🏠 [Repository Home](../README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)
