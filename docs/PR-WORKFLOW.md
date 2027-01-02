@@ -82,3 +82,7 @@ gh pr review --comment --body "Self-review complete: verified Mermaid diagrams, 
 - [ ] Opened PR with `Closes #<number>` (`gh pr create`)
 - [ ] Logged self-review (`gh pr review --comment`)
 - [ ] Squash-merged & pulled `main` (`gh pr merge --squash --delete-branch`)
+
+---
+
+* 🏠 [Repository Home](../README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

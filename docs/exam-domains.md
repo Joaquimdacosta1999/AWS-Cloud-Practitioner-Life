@@ -13,3 +13,7 @@
 - **Questions:** 65 questions (multiple choice / multiple response)
 - **Passing Score:** 700 / 1000
 - **Target Exam Date:** March 2027
+
+---
+
+* 🏠 [Repository Home](../README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

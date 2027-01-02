@@ -1,7 +1,7 @@
 # 📘 Module 1 — Topic 4: Deep-Dive Lesson Notes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -136,4 +136,15 @@ flowchart LR
 > ⚠️ **Trap 3: "AWS handles all compliance certifications, so my application is automatically compliant."**  
 > **Reality:** **False!** AWS certifies the compliance *of* the cloud infrastructure (e.g., ISO 27001, SOC 2, PCI-DSS), **but you** are responsible for ensuring your applications and data handling meet regulatory requirements (like POPIA, HIPAA, or GDPR).
 
-> ⚠️ **Trap 4: "Security Group and Firewall rules are managed by AWS."**  
+> ⚠️ **Trap 4: "Security Group and Firewall rules are managed by AWS."**
+> **Reality:** **False!** AWS secures the physical network infrastructure and underlying hypervisor (*Security OF the Cloud*), **but you** are responsible for configuring VPC Security Groups, Network ACLs (NACLs), route tables, and host-based firewalls (*Security IN the Cloud*).
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ⬅️ **Previous Topic:** [Introduction to AWS Global Infrastructure](../Introduction%20to%20AWS%20Global%20Infrastructure/README.md)
+* ➡️ **Next Section:** [3 - Cloud in Real Life](../../3%20-%20Cloud%20in%20Real%20Life/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

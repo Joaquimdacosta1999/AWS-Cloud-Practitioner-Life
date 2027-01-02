@@ -1,7 +1,7 @@
 # 🌍 Cloud in Real Life: Applying Cloud Concepts to Real-Life Use Cases
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -146,5 +146,10 @@ Watch out for these subtle phrasing traps that AWS loves to test on the CLF-C02 
 
 ## 🔗 Navigation
 
-* ⬅️ **Previous Topic:** [The AWS Shared Responsibility Model](../The%20AWS%20Shared%20Responsibility%20Model/README.md)
+* ⬅️ **Previous Topic:** [The AWS Shared Responsibility Model](../2%20-%20The%20AWS%20Cloud/The%20AWS%20Shared%20Responsibility%20Model/README.md)
 * 🏠 **Module Dashboard:** [Module 1 README](../README.md)
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Topic:** [Module 1 Conclusion](../4%20-%20Module%201%20Conclusion/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

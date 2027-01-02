@@ -74,3 +74,7 @@ gh pr review --comment --body "## Self-Review Checklist
 gh pr merge --merge --delete-branch && \
 git checkout main && git pull origin main
 ```
+
+---
+
+* 🏠 [Repository Home](./README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki) • 📚 [Workflow Playbooks](./docs/README.md)

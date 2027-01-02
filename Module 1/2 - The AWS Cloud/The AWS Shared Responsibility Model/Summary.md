@@ -1,7 +1,7 @@
 # ⚡ Module 1 — Topic 4: Condensed Summary
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -66,4 +66,4 @@ flowchart TD
 
 ---
 
-⬅ **Previous:** [01-Deep-Dive-Notes.md](./01-Deep-Dive-Notes.md) | ➡ **Next:** [03-Practice-Exercises.md](./03-Practice-Exercises.md)
+⬅️ **Deep-Dive Notes:** [The AWS Shared Responsibility Model Lesson.md](./The%20AWS%20Shared%20Responsibility%20Model%20Lesson.md) | 🏠 **Topic Overview:** [README.md](./README.md) | ➡️ **Practice Lab:** [Exercises.md](./Exercises.md) | 📖 **Wiki:** [04. Global Infra & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

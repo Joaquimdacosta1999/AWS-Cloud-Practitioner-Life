@@ -54,3 +54,7 @@ For major study modules or architecture diagrams:
 | **CLF-C02 Accuracy** | Clear distinction between AWS vs. Customer responsibilities, Region/AZ rules, and service roles |
 | **Issue & Board Sync** | PR description includes `Closes #<number>` so Project `#13` auto-moves the card to **Done** |
 | **Clean History** | Merged with `gh pr merge --squash --delete-branch` |
+
+---
+
+* 🏠 [Repository Home](../README.md) • 📖 [AWS Service Bible Wiki](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki)

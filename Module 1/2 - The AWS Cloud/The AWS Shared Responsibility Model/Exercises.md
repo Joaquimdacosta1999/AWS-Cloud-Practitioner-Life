@@ -1,7 +1,7 @@
 # 🧠 Module 1 — Topic 4: Practice Exercises
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -186,4 +186,152 @@ An e-commerce retailer in Johannesburg stores public product photos in one Amazo
 <details>
 <summary>Click to see answer</summary>
 
-✅ **Correct Answer: B**  
+✅ **Correct Answer: B**
+**Explanation:** Under **Security IN the Cloud**, the customer always controls data classification, IAM policies, and Amazon S3 bucket permissions to decide what is public vs. private.
+</details>
+
+---
+
+### 12. Multiple Choice — AWS Physical Security ("Security OF the Cloud")
+Which of the following tasks is **100% AWS's responsibility** under the Shared Responsibility Model?
+- **A.** Configuring IAM password policies for company employees
+- **B.** Guarding physical data center perimeters, HVAC cooling, and decommissioning failed physical hard drives
+- **C.** Patching the Linux guest operating system on an Amazon EC2 instance
+- **D.** Encrypting sensitive customer credit card numbers before uploading to S3
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Guarding physical data center perimeters, HVAC cooling, and decommissioning failed physical hard drives**  
+**Explanation:** Everything physical—facilities, power, cooling, hardware maintenance, and storage media disposal—belongs to AWS (*Security OF the Cloud*).
+</details>
+
+---
+
+### 13. Scenario — Patching on EC2 vs. Amazon RDS
+A company runs one application on **Amazon EC2** (self-managed PostgreSQL) and another on **Amazon RDS** (managed PostgreSQL). Who is responsible for patching the underlying operating system in each case?
+- **A.** AWS patches the OS for both EC2 and RDS.
+- **B.** The customer patches the guest OS on EC2; AWS patches the underlying OS on RDS.
+- **C.** The customer patches the OS for both EC2 and RDS.
+- **D.** Neither party patches operating systems in the cloud.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — The customer patches the guest OS on EC2; AWS patches the underlying OS on RDS.**  
+**Explanation:** Moving from IaaS (**EC2**) to a managed service (**RDS**) shifts underlying OS and database engine patching to AWS—while data, IAM, and encryption remain the customer's responsibility.
+</details>
+
+---
+
+### 14. True / False — Shared Controls
+**True or False:** Patch Management, Configuration Management, and Awareness & Training are examples of **Shared Controls** that apply to both AWS and the customer (in different layers).
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: True**  
+**Explanation:** Both AWS and the customer perform these controls in their respective layers: AWS patches physical host infrastructure and trains AWS employees, while the customer patches guest OS/apps and trains their own staff.
+</details>
+
+---
+
+### 15. Scenario — VPC Security Groups & Firewalls
+A developer accidentally opens port `22` (SSH) to `0.0.0.0/0` in an Amazon EC2 Security Group, exposing an instance to brute-force login attempts. Who is responsible for fixing this firewall configuration?
+- **A.** AWS Security Operations
+- **B.** The Customer
+- **C.** The local ISP
+- **D.** AWS Billing Support
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — The Customer**  
+**Explanation:** Network and firewall configuration inside your VPC (Security Groups, NACLs, route tables) is part of **Security IN the Cloud** and is 100% the customer's responsibility.
+</details>
+
+---
+
+### 16. Multiple Choice — Hypervisor & Virtualization Layer
+Who is responsible for securing and patching the **virtualization layer (hypervisor)** that isolates different customers' Amazon EC2 instances running on shared physical hardware?
+- **A.** Each customer on the host
+- **B.** AWS (*Security OF the Cloud*)
+- **C.** Third-party antivirus vendors
+- **D.** The guest operating system kernel
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — AWS (*Security OF the Cloud*)**  
+**Explanation:** AWS owns and secures the physical host hardware, host OS, and hypervisor/virtualization layer so tenant workloads remain strictly isolated.
+</details>
+
+---
+
+### 17. Scenario — Regulatory Compliance (POPIA / GDPR)
+A South African e-commerce company deploys its web app on AWS in `af-south-1`. The CTO argues, *"Because AWS data centers are ISO 27001 and SOC 2 certified, our app is automatically POPIA compliant."* Is the CTO right?
+- **A.** Yes — AWS certifications automatically cover all customer applications.
+- **B.** No — compliance is shared; AWS certifies the underlying cloud infrastructure, while the customer must design and secure their application and data handling to meet POPIA.
+- **C.** Yes — as long as the app uses Amazon S3.
+- **D.** No — AWS has no compliance certifications.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — No — compliance is shared**  
+**Explanation:** **Exam Trap!** Inheriting AWS infrastructure compliance controls reduces your audit burden, but it never replaces your responsibility to secure customer data and meet application-level regulations.
+</details>
+
+---
+
+### 18. Multiple Choice — Abstracted Services (Amazon S3 & AWS Lambda)
+When using abstracted services like **Amazon S3** or **AWS Lambda**, which security responsibilities STILL belong strictly to the customer?
+- **A.** Physical server racks and cooling
+- **B.** Host OS patching and hardware replacement
+- **C.** Customer data, encryption settings, IAM access permissions, and application code
+- **D.** Fiber-optic cabling between Availability Zones
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: C — Customer data, encryption settings, IAM access permissions, and application code**  
+**Explanation:** Even with serverless/abstracted services where AWS manages the entire OS and runtime, **customer data and access control (IAM)** never leave the customer's responsibility.
+</details>
+
+---
+
+### 19. True / False — AWS Back-Door Access to Customer EC2 Instances
+**True or False:** If AWS detects an unpatched vulnerability in your Windows Server running on Amazon EC2, AWS engineers will automatically log into your EC2 instance and install the patch for you.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: False**  
+**Explanation:** AWS has **no back-door access** into your guest operating system or data. AWS may notify you of security advisories, but only you can log in and patch your EC2 guest OS.
+</details>
+
+---
+
+### 20. Multiple Choice — The House Analogy
+In Joaquim's House Analogy for the Shared Responsibility Model, AWS is the home builder who constructs strong walls, roof, and door locks (*Security OF the Cloud*). What represents the customer's role (*Security IN the Cloud*)?
+- **A.** Pouring the concrete foundation
+- **B.** Locking the front door, deciding who gets keys (IAM), and securing valuables in a safe (encryption)
+- **C.** Maintaining the municipal power substation
+- **D.** Manufacturing the steel locks
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Locking the front door, deciding who gets keys (IAM), and securing valuables in a safe (encryption)**  
+**Explanation:** Strong infrastructure alone doesn't protect an unlocked door—AWS builds the secure foundation, and you control access and data protection inside your environment.
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [The AWS Shared Responsibility Model Lesson.md](./The%20AWS%20Shared%20Responsibility%20Model%20Lesson.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ⬅️ **Previous Topic:** [Introduction to AWS Global Infrastructure](../Introduction%20to%20AWS%20Global%20Infrastructure/README.md)
+* ➡️ **Next Section:** [3 - Cloud in Real Life](../../3%20-%20Cloud%20in%20Real%20Life/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

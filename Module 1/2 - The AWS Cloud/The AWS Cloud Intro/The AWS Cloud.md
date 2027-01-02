@@ -1,7 +1,7 @@
 # 📘 Deep-Dive Notes: What is Cloud Computing?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -108,3 +108,12 @@ flowchart TD
 
 > **⚠️ Trap 3: "Cloud Computing Means Data Centers Don't Exist"**
 > **False!** Data always lives on physical servers inside secure data centers with redundant power and cooling. The difference is that **AWS owns and maintains the data center**, freeing your team to focus on innovation.
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Topic:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md)
+* 📖 **AWS Service Bible Wiki:** [03. Cloud Deployment Models](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/03-Types-of-Cloud-Computing-Deployment-Models)

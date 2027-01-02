@@ -1,6 +1,6 @@
 # ⚡ Joaquim's Rapid Revision Summary: Cloud Introduction
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -38,3 +38,11 @@ flowchart LR
 * **Elasticity:** Automatically expanding and shrinking capacity to match live workload traffic.
 * **Over-Provisioning:** Buying excess physical hardware for peak loads that sits idle during quiet periods.
 
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [Welcome to AWS Cloud Practitioner Essentials.md](./Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Section:** [2 - The AWS Cloud](../2%20-%20The%20AWS%20Cloud/README.md)
+* 📖 **AWS Service Bible Wiki:** [01. Introduction & What is Cloud Computing](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing)

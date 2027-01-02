@@ -1,7 +1,7 @@
 # 🚀 Joaquim's AWS Cloud Practitioner Journey (CLF-C02)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -15,9 +15,9 @@ Howzit! I'm **Joaquim**, and this repository is my personal cloud engineering lo
 | File | Purpose | Study Time | Status |
 | :--- | :--- | :--- | :--- |
 | 📄 **[README.md](README.md)** | High-level dashboard & learning map | 2 mins | ✅ Done |
-| 📘 **[Welcome to AWS Cloud Practitioner Essential](./Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md)** | Deep-dive notes, analogies & exam traps | 15 mins | ✅ Done |
-| ⚡ **[Summary](./Summary.md)** | Rapid 2-page CLF-C02 exam cheat sheet | 5 mins | ✅ Done |
-| 🧠 **[Practice](Exercises.md)** | 20 scenario-based questions with hidden answers | 15 mins | ✅ Done |
+| 📘 **[Welcome to AWS Cloud Practitioner Essentials.md](./Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md)** | Deep-dive notes, analogies & exam traps | 15 mins | ✅ Done |
+| ⚡ **[Summary.md](./Summary.md)** | Rapid 2-page CLF-C02 exam cheat sheet | 5 mins | ✅ Done |
+| 🧠 **[Exercises.md](./Exercises.md)** | 20 scenario-based questions with hidden answers | 15 mins | ✅ Done |
 
 ---
 
@@ -49,9 +49,9 @@ Right now, I am mastering the foundational mechanics of cloud computing—specif
 
 ## 🗂️ Repository File Guide
 * `Welcome to AWS Cloud Practitioner Essentials.md` — My 3-page deep-dive lesson notes with sequence & scaling diagrams.
-* `Module-1-Summary.md` — My 2-page rapid revision sheet with decision trees.
-* `Module-1-Exercises.md` — 20 scenario-based practice questions with hidden collapsible answers.
+* `Summary.md` — My 2-page rapid revision sheet with decision trees.
+* `Exercises.md` — 20 scenario-based practice questions with hidden collapsible answers.
 
-➡️ **Next:** [The AWS Cloud](../2%20-%20The%20AWS%20Cloud/)
+---
 
-
+🏠 **Module Dashboard:** [Module 1 README](../README.md) | ➡️ **Next:** [2 - The AWS Cloud](../2%20-%20The%20AWS%20Cloud/README.md) | 📖 **Wiki:** [01. Intro & What is Cloud](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing)

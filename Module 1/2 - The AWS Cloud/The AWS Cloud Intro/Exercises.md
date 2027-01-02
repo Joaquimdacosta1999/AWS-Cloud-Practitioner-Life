@@ -1,7 +1,7 @@
 # 🧠 Practice Lab: Scenario Questions (What is Cloud Computing?)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -17,6 +17,8 @@ flowchart LR
 ```
 
 ---
+
+## 🧪 Practice Questions
 
 ### Question 1 (Official Knowledge Check)
 You work for a local charity organization in South Africa. Your organization has sensitive donor data that must remain within the country for compliance reasons. However, you also need a solution that can scale quickly to handle seasonal spikes in demand during year-end fundraising. You decide to keep on-premises resources for compliance and use cloud-based resources for dynamic scaling. Which type of cloud deployment does this situation describe?
@@ -226,3 +228,131 @@ Before cloud computing existed, what were the ONLY two ways businesses could run
 
 **✅ Correct Answer: A. In their own data centers or co-located with other customers in a shared facility**
 
+**Why:** Before cloud computing, companies had to either build and maintain their own physical data centers or rent rack space in a third-party colocation facility—both requiring heavy upfront hardware investment.
+</details>
+
+---
+
+### Question 14
+A Cape Town bank must keep its legacy mainframe database inside its own Johannesburg data center due to strict regulatory rules, while launching a new customer-facing mobile app on AWS that connects securely to that database. Which deployment model is this?
+* A. Cloud-based deployment
+* B. On-premises (private cloud) deployment
+* C. Hybrid deployment
+* D. Serverless-only deployment
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: C. Hybrid deployment**
+
+**Why:** A **hybrid deployment** connects cloud-based AWS resources to existing on-premises infrastructure, allowing organizations to keep regulated or legacy systems local while leveraging AWS scalability.
+</details>
+
+---
+
+### Question 15
+True or False: An on-premises deployment never uses virtualization or resource management tools.
+* A. True
+* B. False
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: B. False**
+
+**Why:** **Exam Trap!** On-premises (private cloud) deployments frequently use virtualization and resource management tools to maximize server utilization—they are still classified as on-premises because the organization owns and manages the physical hardware.
+</details>
+
+---
+
+### Question 16
+A brand-new e-commerce startup builds its entire web storefront, database, and analytics pipeline natively on AWS with zero physical servers in its office. Which deployment model is the startup using?
+* A. On-premises deployment
+* B. Hybrid deployment
+* C. Cloud-based deployment
+* D. Colocation deployment
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: C. Cloud-based deployment**
+
+**Why:** In a **cloud-based (all-in) deployment**, every part of the application runs in the cloud—either built natively on AWS or migrated completely from existing infrastructure.
+</details>
+
+---
+
+### Question 17
+Which four core elements make up AWS's official definition of cloud computing?
+* A. On-demand delivery, IT resources, over the internet, pay-as-you-go pricing
+* B. Long-term hardware leases, private fiber, fixed monthly fees, manual racking
+* C. Free servers, unlimited storage, local LAN cables, annual contracts
+* D. Physical servers, diesel generators, security guards, upfront CapEx
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: A. On-demand delivery, IT resources, over the internet, pay-as-you-go pricing**
+
+**Why:** Memorize the exact CLF-C02 definition: *Cloud computing is the on-demand delivery of IT resources over the internet with pay-as-you-go pricing.*
+</details>
+
+---
+
+### Question 18
+How did Amazon Web Services (AWS) originally come into existence?
+* A. Amazon acquired a legacy telecom data center provider in 2015.
+* B. Amazon solved its own internal infrastructure scaling bottlenecks for Amazon.com and realized other businesses faced the same problem.
+* C. AWS was created as a government-only supercomputing network.
+* D. AWS started strictly as a consumer email service.
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: B. Amazon solved its own internal infrastructure scaling bottlenecks for Amazon.com and realized other businesses faced the same problem.**
+
+**Why:** Building standardized, API-driven infrastructure to scale Amazon.com globally led to launching AWS so external developers and enterprises could consume the same building blocks on demand.
+</details>
+
+---
+
+### Question 19
+A healthcare company is migrating 50 applications to AWS over 18 months. During the transition, 20 applications run on AWS while 30 remain in the company's local data center with a secure network bridge between them. Which deployment model describes this transition state?
+* A. Cloud-based
+* B. Hybrid
+* C. On-premises only
+* D. Edge-only
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: B. Hybrid**
+
+**Why:** Phased migrations where workloads temporarily span both on-premises data centers and AWS are a classic **hybrid deployment** use case on CLF-C02.
+</details>
+
+---
+
+### Question 20
+Why is "pay-as-you-go pricing" compared to a household electricity utility bill?
+* A. You pay a fixed price regardless of how much compute you use.
+* B. You must build your own power plant before turning on a light.
+* C. You consume IT resources when needed and pay only for what you actually use, stopping charges when you switch resources off.
+* D. You can only use AWS during off-peak night hours.
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Correct Answer: C. You consume IT resources when needed and pay only for what you actually use, stopping charges when you switch resources off.**
+
+**Why:** Just like flipping off a light switch stops your electricity meter, stopping or terminating on-demand AWS resources stops compute billing.
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [The AWS Cloud.md](./The%20AWS%20Cloud.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ➡️ **Next Topic:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md)
+* 📖 **AWS Service Bible Wiki:** [03. Cloud Deployment Models](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/03-Types-of-Cloud-Computing-Deployment-Models)

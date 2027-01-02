@@ -1,7 +1,7 @@
 # 🧠 Joaquim's 20-Question Practice Lab: Cloud Introduction
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -15,6 +15,8 @@ flowchart LR
 ```
 
 ---
+
+## 🧪 Practice Questions
 
 ### Question 1
 You open an app on your phone to check local rain radar patterns in South Africa. In the client-server model, what role does your smartphone app play?
@@ -291,3 +293,52 @@ Which statement best reflects AWS's core capacity philosophy introduced in Modul
 * A) "Pre-pay for maximum capacity five years in advance."
 * B) "Provision resources right when you need them, and deprovision them as soon as you don't."
 * C) "Run every application on one identical server size."
+* D) "Keep unused servers running year-round in case traffic returns."
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Answer: B — "Provision resources right when you need them, and deprovision them as soon as you don't."**  
+Elasticity and pay-as-you-go billing mean you scale compute up for demand and release it immediately afterward so you never pay for idle capacity.
+</details>
+
+---
+
+### Question 19
+A South African online ticket platform runs a flash sale for a stadium concert. Traffic spikes 20× for two hours and then returns to baseline. Which AWS advantage prevents the company from paying for those extra servers for the rest of the year?
+* A) Physical server over-provisioning
+* B) On-demand provisioning and immediate deprovisioning (Elasticity)
+* C) Purchasing a 5-year colocation rack lease
+* D) Running all workloads on one oversized server permanently
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Answer: B — On-demand provisioning and immediate deprovisioning (Elasticity)**  
+With AWS, you scale capacity up during the 2-hour flash sale and deprovision the extra instances immediately afterward—billing stops the moment resources are released.
+</details>
+
+---
+
+### Question 20
+In the AWS Skill Builder coffee shop analogy, why does the shop use an espresso machine, a milk steamer, and a blender instead of one generic appliance for every drink?
+* A) To illustrate that AWS offers specialized compute instance families optimized for different workloads (CPU, memory, storage, general purpose)
+* B) Because cloud servers can only run one line of code at a time
+* C) Because AWS requires customers to buy physical appliances before creating an account
+* D) To show that clients must bypass server validation
+
+<details>
+<summary>Click to see answer</summary>
+
+**✅ Answer: A — To illustrate that AWS offers specialized compute instance families optimized for different workloads**  
+Right-sizing compute on AWS means matching the instance type (General Purpose, Compute-Optimized, Memory-Optimized, Storage-Optimized) to the specific application workload.
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [Welcome to AWS Cloud Practitioner Essentials.md](./Welcome%20to%20AWS%20Cloud%20Practitioner%20Essentials.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ➡️ **Next Section:** [2 - The AWS Cloud](../2%20-%20The%20AWS%20Cloud/README.md)
+* 📖 **AWS Service Bible Wiki:** [01. Introduction & What is Cloud Computing](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/01-Introduction-and-What-is-Cloud-Computing)

@@ -1,7 +1,7 @@
 # 📘 Module 1 — Topic 3: Deep-Dive Lesson Notes
 ## Introduction to AWS Global Infrastructure
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/) [![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_) [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa) [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/) [![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_) [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa) [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
 > **Howzit! Welcome to the deep-dive notes for Topic 3.**  
 > In this lesson, we peel back the curtain on what "the cloud" actually looks like on the ground. Instead of housing everything in one giant, vulnerable warehouse, AWS engineers its physical hardware into **Data Centers**, **Availability Zones (AZs)**, and **Regions** so your applications stay online even when hardware fails, power grids trip, or disasters strike.
@@ -152,3 +152,18 @@ flowchart LR
         FT_1["Active Node 1 (33% Load)"]
         FT_2["Active Node 2 (33% Load)"]
         FT_3["Active Node 3 (If 1 Fails, 2 & 3 Absorb Instantly)"]
+    end
+
+    style HA fill:#232F3E,stroke:#FF9900,color:#fff
+    style FT fill:#1B660F,stroke:#fff,color:#fff
+```
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ⬅️ **Previous Topic:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md)
+* ➡️ **Next Topic:** [The AWS Shared Responsibility Model](../The%20AWS%20Shared%20Responsibility%20Model/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

@@ -1,7 +1,7 @@
 # 🌍 Module 1.3: Cloud in Real Life — Infrastructure & Shared Responsibility
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -24,9 +24,9 @@ flowchart LR
     style D fill:#31102f,stroke:#f472b6,stroke-width:2px,color:#fff
 ```
 
-- **[📘 Deep-Dive Lesson Notes](./Cloud-in-Real-Life-Notes.md)** — Full architectural analysis, South African e-commerce parallels, and Mermaid system diagrams.
-- **[⚡ Rapid Revision Summary](./Cloud-in-Real-Life-Summary.md)** — High-yield exam cheat sheet and multi-region vs. shared-security decision tree.
-- **[🧪 20 Scenario Exercises](./Cloud-in-Real-Life-Exercises.md)** — Active recall questions with hidden answers and exam trap breakdowns.
+- **[📘 Deep-Dive Lesson Notes](./Cloud%20in%20Real%20Life.md)** — Full architectural analysis, South African e-commerce parallels, and Mermaid system diagrams.
+- **[⚡ Rapid Revision Summary](./Summary.md)** — High-yield exam cheat sheet and multi-region vs. shared-security decision tree.
+- **[🧪 20 Scenario Exercises](./Exercises.md)** — Active recall questions with hidden answers and exam trap breakdowns.
 
 ---
 
@@ -40,6 +40,9 @@ flowchart LR
 
 ## 🔗 Quick Navigation
 
+- [⬅️ Previous Section: The AWS Shared Responsibility Model](../2%20-%20The%20AWS%20Cloud/The%20AWS%20Shared%20Responsibility%20Model/README.md)
+- [➡️ Next Topic: Module 1 Conclusion](../4%20-%20Module%201%20Conclusion/README.md)
 - [⬅️ Back to Module 1 Overview](../README.md)
 - [🏠 Repository Home](../../README.md)
 - [📊 View Overall Progress](../../PROGRESS.md)
+- [📖 Companion Wiki: 04. Global Infrastructure & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)
