@@ -1,7 +1,7 @@
 # 🧠 Module 1 — Topic 3: Practice Exercises
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -209,3 +209,133 @@ A company has no compliance restrictions and has users distributed globally. The
 ---
 
 ### 13. Scenario — Synchronous Database Replication
+A financial payments platform needs synchronous, ultra-low-latency database replication between a primary database and a standby replica so a local power outage never causes data loss. Where should the primary and standby replicas be placed?
+- **A.** In two different AWS Regions on different continents
+- **B.** In two separate Availability Zones (Multi-AZ) within the same AWS Region
+- **C.** On the same physical server inside a single Availability Zone
+- **D.** Inside an Amazon CloudFront Edge Location
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — In two separate Availability Zones (Multi-AZ) within the same AWS Region**  
+**Explanation:** Availability Zones inside the same Region are connected by high-bandwidth, ultra-low-latency, encrypted private fiber—making synchronous replication fast while maintaining physical isolation.
+</details>
+
+---
+
+### 14. Multiple Choice — Defining an Availability Zone
+Which statement accurately describes an AWS **Availability Zone (AZ)**?
+- **A.** A single physical server rack inside a customer's office
+- **B.** One or more discrete data centers with redundant power, networking, and connectivity within an AWS Region
+- **C.** A geographic continent containing multiple AWS Regions
+- **D.** A caching server used only for static website images
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — One or more discrete data centers with redundant power, networking, and connectivity within an AWS Region**  
+**Explanation:** **Exam Trap!** Never assume `1 AZ = 1 data center`. An AZ can consist of one *or more* discrete data centers, physically separated from other AZs in the Region.
+</details>
+
+---
+
+### 15. Scenario — High Availability vs. Fault Tolerance
+A streaming platform runs active-active web servers across 3 Availability Zones so that even if an entire AZ fails, the remaining 2 AZs absorb 100% of traffic with **zero interruption** to viewers. What architectural property does this represent?
+- **A.** Single-AZ deployment
+- **B.** Fault Tolerance
+- **C.** Cold backup recovery
+- **D.** CapEx over-provisioning
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Fault Tolerance**  
+**Explanation:** **High Availability** minimizes downtime (brief failover), whereas **Fault Tolerance** designs redundancy so the system continues operating with **zero interruption** during a component failure.
+</details>
+
+---
+
+### 16. Multiple Choice — Top Region Selection Factor
+A South African government agency must store citizen identity records strictly within South Africa's borders by law, even though another AWS Region overseas offers slightly lower compute pricing. Which Region selection factor takes top priority?
+- **A.** Pricing
+- **B.** Compliance with data governance and legal requirements
+- **C.** Number of Edge Locations
+- **D.** Developer preference
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Compliance with data governance and legal requirements**  
+**Explanation:** Among the 4 Region selection factors (Compliance, Proximity/Latency, Available Services, Pricing), **legal and data residency compliance always comes first**—never break the law to save on compute costs.
+</details>
+
+---
+
+### 17. True / False — Automatic Cross-Region Replication
+**True or False:** AWS automatically copies your customer data to other AWS Regions worldwide as a backup without asking you.
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: False**  
+**Explanation:** AWS **never** moves or replicates your customer data outside the AWS Region(s) you choose unless you explicitly configure cross-Region replication—this guarantees customer control over data sovereignty.
+</details>
+
+---
+
+### 18. Scenario — Proximity & Latency
+A gaming studio in Cape Town notices that players in South Africa experience 190ms latency when connecting to servers in `us-east-1` (N. Virginia). What is the most direct architectural fix?
+- **A.** Add more RAM to the `us-east-1` servers
+- **B.** Deploy game servers in the **Africa (Cape Town) `af-south-1`** Region closer to local players
+- **C.** Move the database to a single Availability Zone in `us-east-1`
+- **D.** Disable encryption on network traffic
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — Deploy game servers in the Africa (Cape Town) `af-south-1` Region**  
+**Explanation:** Physical distance drives network latency. Deploying compute in a Region geographically close to end-users dramatically lowers round-trip delay.
+</details>
+
+---
+
+### 19. Multiple Choice — Service Availability Across Regions
+Before selecting an AWS Region for a brand-new generative AI workload, an architect checks whether Amazon Bedrock is available in that Region. Which of the 4 Region selection factors is she evaluating?
+- **A.** Compliance
+- **B.** Proximity to customers
+- **C.** Available services and features within a Region
+- **D.** Physical security guards
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: C — Available services and features within a Region**  
+**Explanation:** Not every newly launched AWS service or feature is immediately available in every AWS Region, so architects verify service availability before committing to a Region.
+</details>
+
+---
+
+### 20. Multiple Choice — Physical Separation of Availability Zones
+Why are Availability Zones within an AWS Region separated by meaningful physical distance (up to ~100 km / 60 miles) rather than placed in the same building?
+- **A.** To force customers to pay higher cross-Region transfer fees
+- **B.** So localized disasters like floods, power grid failures, or fires cannot take down multiple AZs simultaneously, while staying close enough for low-latency synchronous replication
+- **C.** Because AWS cannot connect buildings closer than 100 km
+- **D.** To prevent customers from using Multi-AZ architectures
+
+<details>
+<summary>Click to see answer</summary>
+
+✅ **Correct Answer: B — So localized disasters cannot take down multiple AZs simultaneously, while staying close enough for low-latency synchronous replication**  
+**Explanation:** AZ spacing balances **physical fault isolation** (independent flood plains, power grids, fiber) with **low-latency private networking** for Multi-AZ high availability.
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [AWS Global Infrastructure Lesson.md](./AWS%20Global%20Infrastructure%20Lesson.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ⬅️ **Previous Topic:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md)
+* ➡️ **Next Topic:** [The AWS Shared Responsibility Model](../The%20AWS%20Shared%20Responsibility%20Model/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

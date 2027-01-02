@@ -1,7 +1,7 @@
 # 🌍 Module 1 — Topic 3: Introduction to AWS Global Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -24,9 +24,9 @@
 | File | Purpose | Est. Read Time |
 | :--- | :--- | :--- |
 | 📄 **[`README.md`](./README.md)** | Topic dashboard, visual architecture map, and navigation *(You are here)* | 2 mins |
-| 📘 **[`01-Deep-Dive-Notes.md`](./01-Deep-Dive-Notes.md)** | Full architectural breakdown, South African scenarios, Mermaid diagrams & Exam Traps | 10 mins |
-| ⚡ **[`02-Condensed-Summary.md`](./02-Condensed-Summary.md)** | 2-page rapid revision cheat sheet & Region selection decision tree | 4 mins |
-| 🧠 **[`03-Practice-Exercises.md`](./03-Practice-Exercises.md)** | 20 CLF-C02 scenario questions with hidden `<details>` answers | 15 mins |
+| 📘 **[`AWS Global Infrastructure Lesson.md`](./AWS%20Global%20Infrastructure%20Lesson.md)** | Full architectural breakdown, South African scenarios, Mermaid diagrams & Exam Traps | 10 mins |
+| ⚡ **[`Summary.md`](./Summary.md)** | 2-page rapid revision cheat sheet & Region selection decision tree | 4 mins |
+| 🧠 **[`Exercises.md`](./Exercises.md)** | 20 CLF-C02 scenario questions with hidden `<details>` answers | 15 mins |
 
 ---
 
@@ -65,4 +65,4 @@ flowchart TD
 
 ---
 
-⬅ **Previous:** [Benefits of the AWS Cloud](../2%20-%20The%20AWS%20Cloud/README.md) | ➡ **Next:** The AWS Shared Responsibility Model
+⬅️ **Previous:** [Benefits of the AWS Cloud](../Benefits%20of%20the%20AWS%20Cloud/README.md) | 🏠 **Section Hub:** [2 - The AWS Cloud](../README.md) | ➡️ **Next:** [The AWS Shared Responsibility Model](../The%20AWS%20Shared%20Responsibility%20Model/README.md) | 📖 **Wiki:** [04. Global Infra & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

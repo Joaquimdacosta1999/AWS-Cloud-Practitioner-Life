@@ -1,7 +1,7 @@
 # ⚡ Module 1 — Topic 3: Condensed Summary
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -69,8 +69,15 @@ flowchart TD
 ## 🎯 4. 30-Second Exam Memory Hooks
 
 1. **Coffee Shop Rule:** 1 shop = 1 AZ (a spilled latte shuts you down). Multiple shops across the city = Multi-AZ (customers walk down the street, business keeps running).
-2. **Region Formula:** `1 AWS Region` $\ge$ `3 Availability Zones` $\ge$ `1+ Data Centers per AZ`.
+2. **Region Formula:** `1 AWS Region` → typically `3+ Availability Zones` → `1+ Discrete Data Centers per AZ`.
 3. **Top Priority Rule:** **Compliance always beats cost.** Never pick a cheaper Region if it violates data residency laws.
 4. **Shared Responsibility Tie-In:** AWS builds the resilient physical Global Infrastructure, **but you** are responsible for architecting your apps to use multiple AZs.
 
 ---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [AWS Global Infrastructure Lesson.md](./AWS%20Global%20Infrastructure%20Lesson.md)
+* 🧪 **Practice Lab:** [20 Scenario Exercises](./Exercises.md)
+* ➡️ **Next Topic:** [The AWS Shared Responsibility Model](../The%20AWS%20Shared%20Responsibility%20Model/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)

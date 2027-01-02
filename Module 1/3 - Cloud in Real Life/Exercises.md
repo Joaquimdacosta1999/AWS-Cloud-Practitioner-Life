@@ -1,7 +1,7 @@
 # 🧪 Active Recall Lab: 20 Scenario-Based Practice Questions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![X](https://img.shields.io/badge/X-@JC____Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jf_da_costa)
 [![GitHub](https://img.shields.io/badge/GitHub-Joaquimdacosta1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joaquimdacosta1999)
 
@@ -176,3 +176,171 @@ In the *Cloud in Real Life* global e-commerce case study, which two specific AWS
 <summary>Click to see answer</summary>
 
 * ✅ **Correct Answer:** B
+* 🧠 **Explanation:** In the AWS Skill Builder case study, the Seattle-based e-commerce retailer expanded into **Europe (`eu-west-1` Ireland)** and **Asia-Pacific (`ap-southeast-1` Singapore)** to place compute close to overseas shoppers.
+</details>
+
+---
+
+### Question 11 (Scenario — Multi-AZ vs. Multi-Region)
+A South African online retailer serves customers exclusively in South Africa (`af-south-1`), but wants its checkout system to stay online automatically if a localized power or fiber failure impacts one data center cluster. What is the most cost-effective architecture?
+* **A.** Deploy across multiple **Availability Zones (Multi-AZ)** inside `af-south-1`
+* **B.** Deploy across 5 AWS Regions on 5 continents
+* **C.** Run a single EC2 instance in one Availability Zone
+* **D.** Move the checkout system back on-premises
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** A
+* 🧠 **Explanation:** **Exam Trap!** For localized High Availability and Fault Tolerance within one geographic market, **Multi-AZ** is the standard, cost-effective design. Use **Multi-Region** for global low latency, data residency across countries, or wide-area disaster recovery.
+</details>
+
+---
+
+### Question 12 (Scenario — Global Latency & Conversion)
+When shoppers in London and Singapore had to send every "Add to Cart" request back to Seattle, checkout felt sluggish and cart abandonment spiked. Why did deploying AWS Regions in Europe and Asia solve this?
+* **A.** It reduced physical distance between compute infrastructure and end-users, slashing network latency.
+* **B.** It eliminated the need for IAM permissions.
+* **C.** It allowed the retailer to stop encrypting payment traffic.
+* **D.** It converted OpEx back into CapEx.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** A
+* 🧠 **Explanation:** Physical distance across undersea fiber cables adds milliseconds to every request. Placing workloads in nearby AWS Regions reduces latency and improves customer conversion.
+</details>
+
+---
+
+### Question 13 (Scenario — Startup Equalizer)
+Why does AWS enable a 5-person startup in Cape Town to compete globally with legacy retail giants?
+* **A.** AWS gives startups free physical data centers in every country.
+* **B.** AWS replaces massive upfront **CapEx** (building overseas data centers) with pay-as-you-go **OpEx**, allowing global deployment in minutes.
+* **C.** AWS waives all PCI-DSS and POPIA compliance requirements for startups.
+* **D.** Startups do not need Multi-AZ resilience.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** B
+* 🧠 **Explanation:** Cloud computing removes the multi-million-dollar capital barrier of leasing international data centers, letting small teams launch globally on a variable pay-as-you-go model.
+</details>
+
+---
+
+### Question 14 (True / False — Data Center Compliance vs. App Compliance)
+**True or False:** Because AWS secures its physical data centers in Ireland (`eu-west-1`) and Singapore (`ap-southeast-1`), the e-commerce company no longer needs to encrypt customer credit card data or restrict IAM access.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** False
+* 🧠 **Explanation:** Under the **Shared Responsibility Model**, AWS secures the physical infrastructure (*Security OF the Cloud*), while the retailer remains 100% responsible for encrypting customer data, managing IAM permissions, and meeting PCI-DSS/POPIA rules (*Security IN the Cloud*).
+</details>
+
+---
+
+### Question 15 (Scenario — Operational Focus)
+How does delegating physical data center security (*Security OF the Cloud*) help the e-commerce company's engineering team during international expansion?
+* **A.** Engineers can focus their time on application features, checkout performance, and PCI-DSS/data security instead of guards, HVAC, and server racks.
+* **B.** Engineers no longer need to patch EC2 operating systems.
+* **C.** Engineers no longer need to configure Security Groups.
+* **D.** AWS writes the company's e-commerce source code.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** A
+* 🧠 **Explanation:** Offloading physical infrastructure security and maintenance frees engineering teams to focus on business differentiation and *Security IN the Cloud*.
+</details>
+
+---
+
+### Question 16 (Multiple Choice — Interlocking Cloud Concepts)
+In a live global e-commerce architecture, which pairing correctly maps each business goal to its AWS mechanism?
+* **A.** Low global latency → Single AZ; Fault tolerance → Single Region; Data encryption → AWS only
+* **B.** Low global latency → Multi-Region; Local resilience → Multi-AZ; Data & IAM protection → Customer (*Security IN the Cloud*)
+* **C.** Low global latency → IAM; Local resilience → CapEx; Data encryption → Physical guards
+* **D.** Low global latency → On-premises; Local resilience → Single server; Data encryption → Hypervisor
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** B
+* 🧠 **Explanation:** Regions solve geographic latency & residency, Multi-AZ delivers high availability/fault tolerance, and the Shared Responsibility Model clarifies security ownership.
+</details>
+
+---
+
+### Question 17 (Scenario — Data Residency Compliance)
+A European regulator requires that EU shoppers' personal profiles remain stored inside the European Union. Which AWS architectural choice satisfies this requirement?
+* **A.** Store EU customer databases in an EU AWS Region such as `eu-west-1` (Ireland) or `eu-central-1` (Frankfurt) and do not replicate them outside the EU.
+* **B.** Store EU customer databases in `us-east-1` because it has lower prices.
+* **C.** Rely on AWS to automatically keep data inside Europe regardless of which Region you pick.
+* **D.** Use a single Availability Zone in Singapore.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** A
+* 🧠 **Explanation:** You choose the AWS Region where your data lives, and AWS never moves it out of that Region without your explicit configuration.
+</details>
+
+---
+
+### Question 18 (Multiple Choice — Availability Zone Misconception)
+A junior engineer says, *"Our app is deployed in two Availability Zones, which means it runs in exactly two physical buildings."* What is inaccurate about this statement?
+* **A.** An Availability Zone is always at least 10 buildings.
+* **B.** An Availability Zone consists of **one or more discrete data centers**, so two AZs may span two or more physical buildings.
+* **C.** Availability Zones do not contain physical buildings.
+* **D.** Two Availability Zones always sit in two different countries.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** B
+* 🧠 **Explanation:** Always remember the exact AWS definition: an AZ is **one or more discrete data centers** with redundant power, networking, and connectivity.
+</details>
+
+---
+
+### Question 19 (Scenario — Handling Regional Traffic Spikes)
+During a major Black Friday sale across Europe and Asia, checkout traffic surges 10× in `eu-west-1` and `ap-southeast-1`. Which cloud capability lets the retailer handle the surge without buying permanent servers?
+* **A.** Elasticity — dynamically scaling compute out during the surge and back in afterward
+* **B.** Fixed hardware procurement
+* **C.** Disabling Multi-AZ failover
+* **D.** Moving traffic back to Seattle headquarters
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** A
+* 🧠 **Explanation:** Elasticity allows each Region to scale independently for local peak events and scale back down when traffic returns to normal.
+</details>
+
+---
+
+### Question 20 (Multiple Choice — Synthesis Takeaway)
+What is the main lesson of *Cloud in Real Life* for the CLF-C02 exam?
+* **A.** Regions, AZs, and the Shared Responsibility Model are unrelated trivia topics.
+* **B.** Real-world cloud architectures combine **Global Infrastructure** (Regions + Multi-AZ) and the **Shared Responsibility Model** simultaneously to deliver low latency, resilience, and secure compliance.
+* **C.** Every workload must be deployed in all AWS Regions worldwide.
+* **D.** Security is solely AWS's job once you deploy Multi-AZ.
+
+<details>
+<summary>Click to see answer</summary>
+
+* ✅ **Correct Answer:** B
+* 🧠 **Explanation:** CLF-C02 scenario questions test how AWS concepts interlock—knowing *which* concept solves latency (Regions), uptime (Multi-AZ), and security boundaries (Shared Responsibility).
+</details>
+
+---
+
+## 🔗 Navigation
+* 🏠 **Topic Overview:** [README.md](./README.md)
+* 📘 **Deep-Dive Notes:** [Cloud in Real Life.md](./Cloud%20in%20Real%20Life.md)
+* ⚡ **Rapid Revision:** [Summary.md](./Summary.md)
+* ⬅️ **Previous Section:** [The AWS Shared Responsibility Model](../2%20-%20The%20AWS%20Cloud/The%20AWS%20Shared%20Responsibility%20Model/README.md)
+* ➡️ **Next Topic:** [Module 1 Conclusion](../4%20-%20Module%201%20Conclusion/README.md)
+* 📖 **AWS Service Bible Wiki:** [04. Global Infrastructure, Security & Compliance](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life/wiki/04-Global-Infrastructure-and-Security-Compliance)
